@@ -1,0 +1,448 @@
+school_dist_code,dbn,school_name,zipcode,shared_space,#of_bus,start_level,final_level,#_of_levels,total_students,#of_boys_sports,#of_girls_sports,#of_coed_sports,pbat,ptech,restrict_geoeligibility,school_accessibility_description,girls_school,boys_school,co-ed_school,#_Lan_cours,#_AP_cours,#of_ECA,grad_rate,attendance_rate,satisfaction_rate,career_rate,stu_sft,Borough,borough_code,sch_dur,Rate
+16,16K498,Brooklyn High School for Law and Technology,11221,0,8,9,12,3,594,2,3,1,0,0,0,2,0,0,1,1,5,1,0.74,0.85,0.58,0.49,0.74,BROOKLYN,1,420,10
+17,17K524,International High School at Prospect Heights,11225,1,6,9,12,3,417,7,5,2,1,0,0,2,0,0,1,1,5,1,0.63,0.88,0.92,0.53,0.86,BROOKLYN,1,420,2
+2,02M531,Repertory Company High School for Theatre Arts,10036,0,69,9,12,3,242,7,5,1,0,0,0,2,0,0,1,2,8,22,0.96,0.91,0.68,0.87,0.85,MANHATTAN,2,380,4
+5,05M670,Thurgood Marshall Academy for Learning and Social Change,10030,0,12,6,12,6,547,1,1,1,0,0,0,2,0,0,1,1,2,11,0.81,0.91,0.59,0.6,0.83,MANHATTAN,2,380,3
+15,15K423,Brooklyn Frontiers High School,11201,0,14,9,12,3,168,1,1,1,0,0,0,2,0,0,1,1,5,11,0.78,0.76,0.68,0.56,0.79,BROOKLYN,1,380,2
+3,03M291,West End Secondary School,10023,0,16,6,10,4,339,1,1,1,0,0,0,2,0,0,1,1,5,1,0.78,0.87,0.91,0.56,0.94,MANHATTAN,2,380,7
+24,24Q299,Bard High School Early College Queens,11101,1,13,9,12,3,623,5,8,1,0,0,0,2,0,0,1,4,5,31,0.99,0.97,0.94,0.94,0.98,QUEENS,3,380,9
+2,02M407,Institute for Collaborative Education (ICE),10003,1,37,6,12,6,492,4,5,1,1,0,0,2,0,0,1,1,5,1,0.87,0.92,0.9,0.75,0.91,MANHATTAN,2,420,3
+27,27Q302,"Queens High School for Information, Research, and Technology",11691,1,2,9,12,3,443,8,7,1,0,0,0,2,0,0,1,1,3,11,0.81,0.84,0.89,0.31,0.9,QUEENS,3,385,3
+12,12X251,Explorations Academy,10460,1,5,9,12,3,351,3,3,1,0,0,0,2,0,0,1,2,4,15,0.66,0.81,0.51,0.37,0.86,BRONX,0,410,2
+3,03M485,Fiorello H. LaGuardia High School of Music & Art and Performing Arts,10023,0,16,9,12,3,2809,9,12,1,0,0,0,2,0,0,1,4,18,26,0.98,0.95,0.91,0.82,0.94,MANHATTAN,2,480,9
+22,22K630,Professional Pathways High School,11235,1,7,0,0,0,205,8,9,1,0,0,0,2,0,0,1,1,5,9,0.78,0.56,0.93,0.56,0.98,BROOKLYN,1,350,2
+21,21K559,Life Academy High School for Film and Music,11214,1,8,9,12,3,303,13,8,1,0,0,0,2,0,0,1,1,5,11,0.89,0.88,0.64,0.6,0.82,BROOKLYN,1,434,3
+11,11X290,Bronx Academy of Health Careers,10467,1,8,9,12,3,395,8,7,1,0,0,0,1,0,0,1,1,3,18,0.81,0.88,0.57,0.59,0.64,BRONX,0,380,3
+9,09X250,Eximius College Preparatory Academy: A College Board School,10456,1,7,9,12,3,432,4,5,1,0,0,0,2,0,0,1,1,5,19,0.89,0.85,0.73,0.57,0.83,BRONX,0,442,3
+3,03M417,Frank McCourt High School,10024,1,8,9,12,3,411,5,6,1,0,0,0,1,0,0,1,1,5,11,0.97,0.93,0.68,0.78,0.85,MANHATTAN,2,426,6
+17,17K547,Brooklyn Academy of Science and the Environment (BASE),11225,1,6,9,12,3,373,7,5,2,0,0,0,2,0,0,1,1,5,17,0.74,0.9,0.77,0.57,0.84,BROOKLYN,1,412,3
+2,02M437,Hudson High School of Learning Technologies,10011,1,13,9,12,3,476,6,5,1,0,0,0,2,0,0,1,1,5,26,0.64,0.79,0.76,0.54,0.83,MANHATTAN,2,405,2
+27,27Q323,Scholars' Academy,11694,0,4,6,12,6,1376,5,5,2,0,0,0,2,0,0,1,1,13,38,1,0.95,0.88,0.98,0.95,QUEENS,3,410,9
+11,11X545,Bronx Aerospace High School,10467,1,8,9,12,3,346,8,7,1,0,0,0,1,0,0,1,1,5,1,0.68,0.82,0.55,0.46,0.67,BRONX,0,461,2
+28,28Q687,Queens High School for the Sciences at York College,11433,0,36,9,12,3,473,4,2,1,0,0,0,2,0,0,1,2,9,22,1,0.97,0.57,0.91,0.93,QUEENS,3,438,10
+18,18K576,Victory Collegiate High School,11236,1,5,9,12,3,401,9,8,1,0,0,0,2,0,0,1,1,2,26,0.76,0.88,0.49,0.53,0.72,BROOKLYN,1,374,3
+19,19K404,Academy for Young Writers,11208,1,7,6,12,6,546,2,3,1,0,0,0,1,0,0,1,1,3,24,0.89,0.88,0.71,0.73,0.87,BROOKLYN,1,398,3
+15,15K684,Millennium Brooklyn High School,11215,1,4,9,12,3,672,6,8,1,0,0,0,1,0,0,1,2,10,25,0.99,0.94,0.92,0.88,0.96,BROOKLYN,1,380,8
+31,31R445,Port Richmond High School,10302,1,14,9,12,3,1549,14,12,2,0,0,0,2,0,0,1,2,11,31,0.67,0.86,0.86,0.36,0.81,STATEN ISLAND,4,420,2
+23,23K514,Frederick Douglass Academy VII High School,11212,1,5,9,12,3,157,2,2,1,0,0,0,2,0,0,1,1,2,1,0.66,0.82,0.87,0.37,0.85,BROOKLYN,1,376,4
+6,06M423,High School for Excellence and Innovation,10034,1,8,9,12,3,201,1,2,1,0,0,0,2,0,0,1,1,4,14,0.78,0.68,0.89,0.56,0.97,MANHATTAN,2,385,1
+2,02M294,Essex Street Academy,10002,1,9,9,12,3,340,7,7,1,1,0,0,2,0,0,1,2,1,21,0.83,0.87,0.87,0.74,0.96,MANHATTAN,2,405,3
+5,05M304,Mott Hall High School,10030,1,14,9,12,3,297,3,2,1,0,0,0,2,0,0,1,1,5,8,0.66,0.8,0.61,0.36,0.74,MANHATTAN,2,450,2
+2,02M413,School of the Future High School,10010,0,48,6,12,6,750,4,5,1,1,0,0,1,0,0,1,2,4,20,0.99,0.94,0.76,0.79,0.9,MANHATTAN,2,395,8
+7,07X334,International Community High School,10454,1,12,9,12,3,436,3,3,2,1,0,0,2,0,0,1,2,1,24,0.62,0.89,0.92,0.42,0.93,BRONX,0,411,2
+2,02M655,Life Sciences Secondary School,10128,0,16,9,12,3,574,3,3,1,0,0,0,2,0,0,1,1,5,31,0.6,0.8,0.61,0.47,0.66,MANHATTAN,2,380,2
+31,31R450,Curtis High School,10301,0,22,9,12,3,2587,14,16,2,0,0,0,2,0,0,1,3,9,38,0.73,0.85,0.9,0.48,0.75,STATEN ISLAND,4,390,3
+18,18K637,Academy for Conservation and the Environment,11236,1,5,9,12,3,285,9,8,1,0,0,0,2,0,0,1,1,4,13,0.81,0.82,0.66,0.48,0.77,BROOKLYN,1,380,2
+21,21K410,Abraham Lincoln High School,11235,1,4,9,12,3,1998,11,12,1,0,0,1,2,0,0,1,2,8,32,0.71,0.86,0.85,0.45,0.84,BROOKLYN,1,462,3
+2,02M303,The Facing History School,10019,1,13,9,12,3,382,6,2,1,1,0,0,2,0,0,1,1,1,22,0.76,0.82,0.82,0.55,0.92,MANHATTAN,2,380,2
+8,08X558,Westchester Square Academy,10461,1,8,9,12,3,609,10,11,2,0,0,0,2,0,0,1,1,5,14,0.74,0.87,0.65,0.6,0.68,BRONX,0,380,3
+2,02M412,N.Y.C. Lab School for Collaborative Studies,10011,1,15,9,12,3,498,4,8,1,0,0,0,1,0,0,1,1,9,21,0.97,0.94,0.83,0.87,0.94,MANHATTAN,2,410,9
+4,04M495,Park East High School,10029,0,17,9,12,3,406,8,7,1,0,0,0,2,0,0,1,1,6,23,0.96,0.94,0.92,0.69,0.95,MANHATTAN,2,390,6
+2,02M047,47 The American Sign Language and English Secondary School,10010,1,48,9,12,3,165,1,1,1,0,0,0,2,0,0,1,1,3,25,0.91,0.86,0.55,0.62,0.92,MANHATTAN,2,375,7
+7,07X600,Alfred E. Smith Career and Technical Education High School,10451,1,15,9,12,3,463,9,3,1,0,0,0,2,0,0,1,1,4,11,0.8,0.84,0.8,0.37,0.73,BRONX,0,450,2
+14,14K449,"Brooklyn Latin School, The",11206,1,7,9,12,3,678,2,2,1,0,0,0,2,0,0,1,3,5,20,0.99,0.93,0.78,0.85,0.89,BROOKLYN,1,390,10
+9,09X404,School for Excellence,10456,1,9,9,12,3,375,3,3,1,0,0,0,2,0,0,1,1,1,20,0.58,0.66,0.59,0.35,0.79,BRONX,0,380,2
+6,06M540,A. Philip Randolph Campus High School,10031,0,12,9,12,3,1375,10,8,1,0,0,0,2,0,0,1,2,6,8,0.73,0.84,0.96,0.53,0.87,MANHATTAN,2,380,3
+26,26Q495,Bayside High School,11361,0,5,9,12,3,3024,12,14,1,0,0,1,2,0,0,1,6,6,46,0.97,0.93,0.88,0.84,0.79,QUEENS,3,460,5
+10,10X565,High School for Energy and Technology,10458,1,8,9,12,3,410,2,2,1,0,0,0,2,0,0,1,1,2,30,0.63,0.83,0.51,0.48,0.64,BRONX,0,374,2
+11,11X249,Bronx Health Sciences High School,10475,1,10,9,12,3,315,10,9,1,0,0,0,2,0,0,1,1,2,9,0.93,0.93,0.26,0.87,0.88,BRONX,0,465,3
+21,21K468,Kingsborough Early College School,11214,1,8,6,12,6,657,13,8,1,0,0,0,2,0,0,1,1,2,1,0.98,0.91,0.72,0.89,0.79,BROOKLYN,1,380,7
+2,02M135,The Urban Assembly School for Emergency Management,10038,1,33,9,12,3,281,10,10,1,0,0,0,1,0,0,1,1,5,23,0.74,0.83,0.67,0.56,0.86,MANHATTAN,2,380,3
+32,32K403,Academy for Environmental Leadership,11237,1,10,9,12,3,272,4,4,1,0,0,0,2,0,0,1,2,6,7,0.7,0.8,0.57,0.44,0.8,BROOKLYN,1,380,2
+32,32K403,Academy for Environmental Leadership,11237,1,10,9,12,3,272,4,4,1,0,0,0,2,0,0,1,2,6,7,0.7,0.8,0.57,0.44,0.8,BROOKLYN,1,380,6
+32,32K168,"Brooklyn School for Math and Research (B-SMARt), The",11237,1,10,9,12,3,269,4,4,1,0,0,0,2,0,0,1,1,5,12,0.89,0.88,0.75,0.68,0.84,BROOKLYN,1,450,2
+32,32K168,"Brooklyn School for Math and Research (B-SMARt), The",11237,1,10,9,12,3,269,4,4,1,0,0,0,2,0,0,1,1,5,12,0.89,0.88,0.75,0.68,0.84,BROOKLYN,1,450,6
+32,32K552,The Academy of Urban Planning and Engineering,11237,1,10,9,12,3,197,4,4,1,0,0,0,2,0,0,1,1,5,15,0.79,0.89,0.74,0.34,0.82,BROOKLYN,1,455,2
+32,32K552,The Academy of Urban Planning and Engineering,11237,1,10,9,12,3,197,4,4,1,0,0,0,2,0,0,1,1,5,15,0.79,0.89,0.74,0.34,0.82,BROOKLYN,1,455,6
+32,32K549,"Brooklyn School for Social Justice, The",11237,1,10,9,12,3,364,4,4,1,0,0,0,2,0,0,1,1,3,19,0.69,0.78,0.64,0.48,0.74,BROOKLYN,1,380,2
+32,32K549,"Brooklyn School for Social Justice, The",11237,1,10,9,12,3,364,4,4,1,0,0,0,2,0,0,1,1,3,19,0.69,0.78,0.64,0.48,0.74,BROOKLYN,1,380,6
+2,02M420,High School for Health Professions and Human Services,10003,1,37,9,12,3,1819,4,9,1,0,0,0,2,0,0,1,1,11,29,0.94,0.92,0.88,0.72,0.93,MANHATTAN,2,405,4
+25,25Q670,Robert F. Kennedy Community High School,11366,0,18,9,12,3,756,6,6,1,0,0,1,2,0,0,1,2,5,28,0.81,0.9,0.74,0.67,0.82,QUEENS,3,390,3
+19,19K507,Performing Arts and Technology High School,11207,1,4,9,12,3,450,8,5,1,0,0,0,2,0,0,1,1,7,20,0.54,0.86,0.89,0.41,0.76,BROOKLYN,1,420,1
+9,09X505,"Bronx School for Law, Government and Justice",10451,0,10,6,12,6,771,5,5,1,0,0,0,1,0,0,1,1,5,14,0.85,0.91,0.81,0.71,0.81,BRONX,0,440,6
+31,31R600,Ralph R. McKee Career and Technical Education High School,10301,0,22,9,12,3,792,15,15,2,0,0,0,2,0,0,1,1,3,16,0.77,0.87,0.77,0.3,0.77,STATEN ISLAND,4,410,3
+9,09X365,Academy for Language and Technology,10453,1,9,9,12,3,323,2,2,1,0,0,0,1,0,0,1,1,3,8,0.96,0.89,0.83,0.74,0.91,BRONX,0,480,3
+13,13K265,Dr. Susan S. McKinney Secondary School of the Arts,11205,1,5,6,12,6,370,2,2,2,0,0,0,2,0,0,1,1,4,1,0.69,0.76,0.79,0.45,0.85,BROOKLYN,1,380,2
+1,01M448,University Neighborhood High School,10002,0,9,9,12,3,465,3,2,1,0,0,0,2,0,0,1,2,4,17,0.9,0.93,0.73,0.7,0.92,MANHATTAN,2,385,5
+18,18K633,High School for Medical Professions,11236,1,7,9,12,3,424,9,8,1,0,0,0,2,0,0,1,1,6,17,0.93,0.91,0.58,0.69,0.87,BROOKLYN,1,380,4
+19,19K615,Transit Tech Career and Technical Education High School,11208,0,5,9,12,3,713,9,4,1,0,0,0,2,0,0,1,1,7,22,0.73,0.84,0.78,0.45,0.77,BROOKLYN,1,410,2
+20,20K445,New Utrecht High School,11214,0,6,9,12,3,3563,11,10,1,0,0,0,2,0,0,1,3,17,23,0.8,0.87,0.69,0.59,0.71,BROOKLYN,1,410,4
+7,07X427,Community School for Social Justice,10451,1,11,9,12,3,330,3,6,1,1,0,0,1,0,0,1,1,5,7,0.55,0.79,0.92,0.53,0.95,BRONX,0,390,1
+24,24Q236,International High School for Health Sciences,11373,1,14,9,12,3,307,8,9,1,1,0,0,2,0,0,1,1,5,19,0.61,0.88,0.93,0.56,0.85,QUEENS,3,390,2
+27,27Q260,Frederick Douglass Academy VI High School,11691,1,2,9,12,3,349,8,7,1,0,0,0,2,0,0,1,1,4,12,0.47,0.83,0.52,0.34,0.69,QUEENS,3,380,4
+9,09X227,Bronx Collegiate Academy,10457,1,10,9,12,3,396,8,8,1,0,0,0,2,0,0,1,3,4,15,0.67,0.85,0.82,0.33,0.8,BRONX,0,430,2
+2,02M282,Urban Assembly Maker Academy,10038,1,33,9,12,3,386,10,10,1,0,0,0,1,0,0,1,2,3,17,0.78,0.89,0.8,0.56,0.86,MANHATTAN,2,405,3
+3,03M415,Wadleigh Secondary School for the Performing & Visual Arts,10026,1,9,6,12,6,278,1,1,1,0,0,0,2,0,0,1,1,3,28,0.75,0.81,0.74,0.4,0.91,MANHATTAN,2,456,2
+10,10X477,Marble Hill High School for International Studies,10463,1,10,9,12,3,437,10,11,2,0,0,0,2,0,0,1,4,7,27,0.9,0.93,0.91,0.82,0.89,BRONX,0,490,5
+25,25Q281,East-West School of International Studies,11355,1,8,6,12,6,649,1,1,1,0,0,0,2,0,0,1,4,6,26,0.93,0.91,0.78,0.87,0.9,QUEENS,3,380,7
+21,21K540,John Dewey High School,11223,0,6,9,12,3,2309,7,9,1,0,0,0,2,0,0,1,2,16,33,0.8,0.88,0.86,0.57,0.8,BROOKLYN,1,380,3
+15,15K592,Khalil Gibran International Academy,11217,1,11,9,12,3,270,1,1,1,0,0,0,2,0,0,1,2,5,17,0.67,0.85,0.61,0.57,0.76,BROOKLYN,1,426,2
+27,27Q400,August Martin High School,11434,1,6,9,12,3,334,4,2,1,0,0,0,1,0,0,1,2,2,18,0.63,0.82,0.6,0.24,0.83,QUEENS,3,440,2
+21,21K728,Liberation Diploma Plus High School,11224,0,7,0,0,0,225,1,1,1,0,0,0,2,0,0,1,1,5,9,0.78,0.53,1,0.56,1,BROOKLYN,1,380,1
+29,29Q492,"Mathematics, Science Research and Technology Magnet High School",11411,1,5,9,12,3,415,6,11,1,0,0,0,2,0,0,1,1,3,17,0.71,0.8,0.57,0.41,0.76,QUEENS,3,377,3
+24,24Q267,High School of Applied Communication,11101,1,13,9,12,3,417,5,8,1,0,0,0,2,0,0,1,1,4,8,0.82,0.89,0.53,0.65,0.81,QUEENS,3,380,3
+2,02M439,Manhattan Village Academy,10010,0,47,9,12,3,456,3,2,1,0,0,0,2,0,0,1,2,14,13,0.99,0.98,0.53,0.91,0.93,MANHATTAN,2,385,9
+10,10X368,In-Tech Academy (M.S. / High School 368),10463,1,10,6,12,6,1003,3,4,1,0,0,0,1,0,0,1,2,6,19,0.86,0.91,0.76,0.78,0.85,BRONX,0,400,3
+13,13K350,Urban Assembly High School of Music and Art,11201,1,14,9,12,3,221,2,2,1,0,0,0,2,0,0,1,1,4,15,0.78,0.81,0.26,0.6,0.82,BROOKLYN,1,467,2
+27,27Q308,Robert H. Goddard High School of Communication Arts and Technology,11417,1,9,9,12,3,621,3,3,1,0,0,0,2,0,0,1,1,7,16,0.93,0.92,0.89,0.65,0.94,QUEENS,3,380,5
+21,21K337,International High School at Lafayette,11214,1,8,9,12,3,337,13,8,1,1,0,0,2,0,0,1,1,1,1,0.67,0.89,0.89,0.51,0.83,BROOKLYN,1,405,2
+28,28Q350,Jamaica Gateway to the Sciences,11432,1,14,9,12,3,511,12,10,4,0,0,0,2,0,0,1,1,5,19,0.83,0.88,0.8,0.73,0.85,QUEENS,3,405,5
+16,16K688,The Brooklyn Academy of Global Finance,11221,1,9,9,12,3,135,1,1,1,0,0,0,2,0,0,1,1,5,14,0.66,0.78,0.76,0.26,0.85,BROOKLYN,1,435,1
+28,28Q620,Thomas A. Edison Career and Technical Education High School,11432,0,22,9,12,3,2133,10,8,2,0,0,0,2,0,0,1,1,10,36,0.89,0.93,0.88,0.73,0.87,QUEENS,3,450,6
+6,06M463,High School for Media and Communications,10040,1,10,9,12,3,408,6,8,1,0,0,0,2,0,0,1,2,5,16,0.46,0.9,0.73,0.35,0.72,MANHATTAN,2,465,1
+6,06M463,High School for Media and Communications,10040,1,10,9,12,3,408,6,8,1,0,0,0,2,0,0,1,2,5,16,0.46,0.9,0.73,0.35,0.72,MANHATTAN,2,465,2
+6,06M463,High School for Media and Communications,10040,1,10,9,12,3,408,6,8,1,0,0,0,2,0,0,1,2,5,16,0.46,0.9,0.73,0.35,0.72,MANHATTAN,2,465,2
+6,06M468,High School for Health Careers and Sciences,10040,1,10,9,12,3,463,6,8,1,0,0,0,2,0,0,1,1,3,12,0.62,0.87,0.81,0.39,0.8,MANHATTAN,2,465,1
+6,06M468,High School for Health Careers and Sciences,10040,1,10,9,12,3,463,6,8,1,0,0,0,2,0,0,1,1,3,12,0.62,0.87,0.81,0.39,0.8,MANHATTAN,2,465,2
+6,06M468,High School for Health Careers and Sciences,10040,1,10,9,12,3,463,6,8,1,0,0,0,2,0,0,1,1,3,12,0.62,0.87,0.81,0.39,0.8,MANHATTAN,2,465,2
+6,06M462,The College Academy,10040,1,10,9,12,3,460,6,8,1,0,0,0,2,0,0,1,1,5,16,0.54,0.85,0.7,0.38,0.67,MANHATTAN,2,465,1
+6,06M462,The College Academy,10040,1,10,9,12,3,460,6,8,1,0,0,0,2,0,0,1,1,5,16,0.54,0.85,0.7,0.38,0.67,MANHATTAN,2,465,2
+6,06M462,The College Academy,10040,1,10,9,12,3,460,6,8,1,0,0,0,2,0,0,1,1,5,16,0.54,0.85,0.7,0.38,0.67,MANHATTAN,2,465,2
+10,10X237,"The Marie Curie School for Medicine, Nursing, and Health Professions",10463,1,14,9,12,3,489,1,3,1,0,0,0,2,0,0,1,1,4,12,0.57,0.82,0.58,0.68,0.71,BRONX,0,380,3
+1,01M509,Marta Valle High School,10002,1,10,9,12,3,148,1,2,1,0,0,0,2,0,0,1,2,3,19,0.74,0.79,0.64,0.49,0.89,MANHATTAN,2,380,1
+28,28Q167,Metropolitan Expeditionary Learning School,11375,1,11,6,12,6,841,8,8,1,0,0,0,1,0,0,1,2,2,12,0.97,0.93,0.83,0.9,0.9,QUEENS,3,410,5
+8,08X367,"Archimedes Academy for Math, Science and Technology Applications",10473,1,5,6,12,6,686,3,6,1,0,0,0,2,0,0,1,1,5,11,0.63,0.78,0.59,0.43,0.7,BRONX,0,410,3
+17,17K539,High School for Service & Learning at Erasmus,11226,1,12,9,12,3,354,10,9,3,0,0,0,2,0,0,1,2,2,22,0.82,0.84,0.72,0.49,0.72,BROOKLYN,1,380,3
+24,24Q455,Newtown High School,11373,1,14,9,12,3,1921,8,9,1,0,0,1,2,0,0,1,4,11,30,0.71,0.9,0.9,0.49,0.85,QUEENS,3,450,3
+27,27Q475,Richmond Hill High School,11418,0,7,9,12,3,1681,10,9,2,0,0,0,2,0,0,1,1,6,37,0.69,0.87,0.86,0.42,0.8,QUEENS,3,456,3
+23,23K493,Brooklyn Collegiate: A College Board School,11233,1,6,9,12,3,271,1,1,1,0,0,0,2,0,0,1,2,6,16,0.63,0.85,0.82,0.5,0.78,BROOKLYN,1,455,2
+2,02M545,High School for Dual Language and Asian Studies,10002,1,9,9,12,3,396,7,7,1,0,0,0,2,0,0,1,1,8,15,1,0.98,0.67,0.86,0.92,MANHATTAN,2,455,10
+15,15K667,Sunset Park High School,11232,1,13,9,12,3,1230,6,5,1,0,0,0,1,0,0,1,1,5,18,0.77,0.87,0.87,0.51,0.9,BROOKLYN,1,405,3
+2,02M280,Manhattan Early College School for Advertising,10038,1,33,9,14,5,367,10,10,1,0,1,0,1,0,0,1,1,1,17,0.78,0.92,0.85,0.56,0.86,MANHATTAN,2,380,5
+6,06M348,Washington Heights Expeditionary Learning School (WHEELS),10033,1,13,0,12,12,815,3,4,1,0,0,0,2,0,0,1,1,2,13,0.77,0.84,0.73,0.56,0.87,MANHATTAN,2,410,3
+7,07X500,Hostos-Lincoln Academy of Science,10455,1,9,6,12,6,508,1,3,1,0,0,0,2,0,0,1,1,1,17,0.84,0.91,0.63,0.77,0.87,BRONX,0,390,5
+14,14K614,Young Women's Leadership School of Brooklyn (TYWLS),11206,1,9,6,12,6,406,7,7,1,0,0,0,2,1,0,0,1,4,21,1,0.88,0.58,0.97,0.86,BROOKLYN,1,420,5
+7,07X473,Mott Haven Village Preparatory High School,10455,1,13,9,12,3,358,10,6,2,0,0,0,2,0,0,1,2,2,12,0.53,0.78,0.65,0.48,0.83,BRONX,0,380,2
+18,18K617,High School for Innovation in Advertising and Media,11236,1,7,9,12,3,255,9,8,1,0,0,0,2,0,0,1,1,2,14,0.7,0.86,0.66,0.53,0.7,BROOKLYN,1,380,2
+25,25Q460,Flushing High School,11354,1,21,9,12,3,1692,11,9,1,0,0,0,2,0,0,1,2,11,21,0.6,0.85,0.75,0.42,0.76,QUEENS,3,449,2
+30,30Q502,Information Technology High School,11101,1,15,9,12,3,1007,8,7,1,0,0,1,2,0,0,1,1,8,17,0.84,0.9,0.79,0.59,0.83,QUEENS,3,410,5
+30,30Q445,William Cullen Bryant High School,11103,1,4,9,12,3,2394,11,12,1,0,0,0,2,0,0,1,4,14,30,0.72,0.89,0.87,0.52,0.78,QUEENS,3,409,3
+10,10X268,Kingsbridge International High School,10468,1,15,9,12,3,470,8,7,1,0,0,0,1,0,0,1,1,3,17,0.57,0.87,0.78,0.32,0.84,BRONX,0,405,2
+11,11X542,Pelham Preparatory Academy,10469,1,6,9,12,3,501,10,11,1,0,0,0,2,0,0,1,1,7,22,0.9,0.9,0.71,0.68,0.82,BRONX,0,450,4
+3,03M541,Manhattan / Hunter Science High School,10023,1,16,9,12,3,442,10,10,1,0,0,0,2,0,0,1,2,2,24,0.99,0.97,0.77,0.88,0.95,MANHATTAN,2,390,9
+5,05M499,Frederick Douglass Academy,10039,0,9,6,12,6,1362,11,8,1,0,0,0,2,0,0,1,3,9,15,0.82,0.89,0.8,0.59,0.77,MANHATTAN,2,390,4
+14,14K477,East Williamsburg Scholars Academy,11211,1,5,9,12,3,335,7,6,1,0,0,0,2,0,0,1,2,4,31,0.64,0.77,0.75,0.3,0.82,BROOKLYN,1,410,2
+14,14K478,"The High School for Enterprise, Business and Technology",11211,1,5,9,12,3,872,7,6,1,0,0,0,2,0,0,1,2,8,22,0.78,0.85,0.74,0.61,0.72,BROOKLYN,1,461,2
+22,22K425,James Madison High School,11229,0,11,9,12,3,3657,17,18,2,0,0,1,2,0,0,1,5,16,26,0.83,0.94,0.87,0.64,0.75,BROOKLYN,1,448,4
+31,31R064,Gaynor McCown Expeditionary Learning School,10314,1,13,9,12,3,439,8,10,1,0,0,0,1,0,0,1,1,4,20,0.91,0.91,0.61,0.79,0.92,STATEN ISLAND,4,380,5
+32,32K545,EBC High School for Public Service-Bushwick,11221,0,10,9,12,3,498,3,4,1,0,0,0,2,0,0,1,1,3,10,0.71,0.87,0.78,0.4,0.87,BROOKLYN,1,380,2
+2,02M399,The High School For Language and Diplomacy,10003,1,44,9,12,3,327,5,3,1,0,0,0,1,0,0,1,2,4,15,0.81,0.82,0.49,0.72,0.76,MANHATTAN,2,380,3
+11,11X288,Collegiate Institute for Math and Science (CIMS),10469,1,6,9,12,3,616,10,11,1,0,0,0,2,0,0,1,1,10,18,0.9,0.9,0.8,0.81,0.76,BRONX,0,380,4
+1,01M696,Bard High School Early College,10002,0,8,9,12,3,588,3,6,1,0,0,0,1,0,0,1,5,5,24,0.99,0.95,0.9,0.98,0.96,MANHATTAN,2,410,9
+21,21K620,William E. Grady Career and Technical Education High School,11235,0,5,9,12,3,458,12,4,1,0,0,0,2,0,0,1,1,5,14,0.71,0.82,0.83,0.22,0.78,BROOKLYN,1,390,2
+17,17K531,The School for Human Rights,11203,1,6,9,12,3,441,7,8,1,0,0,0,2,0,0,1,2,3,23,0.74,0.92,0.77,0.49,0.85,BROOKLYN,1,380,3
+2,02M605,Humanities Preparatory Academy,10011,1,13,9,12,3,235,6,5,1,1,0,0,2,0,0,1,2,3,14,0.78,0.85,0.82,0.56,0.86,MANHATTAN,2,405,3
+22,22K611,Origins High School,11235,1,7,9,12,3,427,8,9,1,0,0,0,2,0,0,1,3,5,16,0.76,0.83,0.81,0.56,0.87,BROOKLYN,1,411,3
+2,02M392,Manhattan Business Academy,10011,1,13,9,12,3,423,6,5,1,0,0,0,2,0,0,1,2,3,9,0.86,0.87,0.83,0.77,0.88,MANHATTAN,2,390,4
+10,10X546,Bronx Theatre High School,10463,1,10,9,12,3,389,10,11,2,0,0,0,2,0,0,1,1,4,27,0.66,0.78,0.84,0.46,0.85,BRONX,0,380,2
+3,03M859,Special Music School,10023,1,10,0,12,12,314,10,10,1,0,0,0,2,0,0,1,1,8,16,0.98,0.95,0.87,0.56,0.95,MANHATTAN,2,380,9
+18,18K567,Brooklyn Theatre Arts High School,11236,1,5,9,12,3,362,9,8,1,0,0,0,2,0,0,1,1,3,11,0.83,0.82,0.73,0.46,0.72,BROOKLYN,1,380,3
+12,12X478,The Cinema School,10472,1,7,9,12,3,290,3,5,1,0,0,0,1,0,0,1,1,3,13,0.96,0.89,0.67,0.6,0.91,BRONX,0,386,3
+13,13K595,Bedford Academy High School,11216,0,9,9,12,3,364,1,2,1,0,0,0,2,0,0,1,3,11,1,0.98,0.93,0.49,0.88,0.91,BROOKLYN,1,495,8
+2,02M418,Millennium High School,10004,0,36,9,12,3,666,6,8,1,0,0,0,1,0,0,1,2,7,25,0.99,0.96,0.71,0.91,0.95,MANHATTAN,2,390,10
+10,10X243,West Bronx Academy for the Future,10458,1,15,6,12,6,607,4,6,1,0,0,0,1,0,0,1,2,6,1,0.87,0.84,0.76,0.54,0.75,BRONX,0,405,4
+8,08X293,Renaissance High School for Musical Theater and the Arts,10461,1,8,9,12,3,465,10,11,2,0,0,0,2,0,0,1,1,3,24,0.7,0.82,0.84,0.43,0.8,BRONX,0,405,3
+12,12X267,Bronx Latin,10456,1,12,6,12,6,579,1,1,1,0,0,0,1,0,0,1,2,5,18,0.96,0.9,0.83,0.82,0.94,BRONX,0,380,5
+3,03M860,Frederick Douglass Academy II Secondary School,10026,1,9,6,12,6,354,8,7,1,0,0,0,2,0,0,1,1,6,29,0.71,0.82,0.6,0.39,0.74,MANHATTAN,2,405,3
+4,04M435,Manhattan Center for Science and Mathematics,10029,1,14,9,12,3,1625,9,6,1,0,0,0,2,0,0,1,2,16,32,0.96,0.93,0.87,0.8,0.91,MANHATTAN,2,380,7
+17,17K600,Clara Barton High School,11225,0,6,9,12,3,1221,5,6,1,0,0,0,2,0,0,1,4,5,19,0.75,0.89,0.68,0.52,0.64,BROOKLYN,1,460,3
+11,11X270,Academy for Scholarship and Entrepreneurship: A College Board School,10466,1,4,9,12,3,377,4,5,1,0,0,0,1,0,0,1,1,3,10,0.65,0.81,0.4,0.4,0.67,BRONX,0,375,2
+18,18K563,It Takes a Village Academy,11203,1,6,9,12,3,730,9,8,1,0,0,0,2,0,0,1,2,6,18,0.89,0.91,0.8,0.76,0.67,BROOKLYN,1,480,5
+5,05M369,Urban Assembly School for the Performing Arts,10027,1,11,9,12,3,356,1,1,1,0,0,0,2,0,0,1,1,4,15,0.73,0.81,0.8,0.68,0.84,MANHATTAN,2,440,2
+3,03M479,Beacon High School,10036,1,14,9,12,3,1380,7,10,1,1,0,0,1,0,0,1,2,5,24,1,0.96,0.96,0.87,0.96,MANHATTAN,2,380,10
+3,03M307,The Urban Assembly School for Media Studies,10023,1,16,9,12,3,397,10,10,1,0,0,0,2,0,0,1,1,3,11,0.77,0.84,0.83,0.54,0.92,MANHATTAN,2,367,3
+28,28Q284,York Early College Academy,11433,1,12,6,12,6,646,2,6,1,0,0,0,2,0,0,1,1,1,1,0.99,0.95,0.76,0.94,0.93,QUEENS,3,380,8
+10,10X264,Bronx Academy for Software Engineering (BASE),10458,1,8,9,12,3,426,2,2,1,0,1,0,2,0,0,1,1,4,9,0.78,0.88,0.73,0.56,0.82,BRONX,0,385,3
+25,25Q252,"Queens School of Inquiry, The",11366,1,13,6,12,6,576,3,3,1,0,0,0,2,0,0,1,5,2,16,0.95,0.93,0.69,0.97,0.82,QUEENS,3,425,6
+25,25Q241,Queens High School for Language Studies,11354,1,21,9,12,3,427,11,9,1,0,0,0,2,0,0,1,1,4,14,0.95,0.95,0.84,0.56,0.94,QUEENS,3,449,5
+2,02M408,Professional Performing Arts High School (PPAS),10036,1,40,6,12,6,565,7,5,1,0,0,0,2,0,0,1,1,5,20,0.93,0.93,0.73,0.74,0.96,MANHATTAN,2,435,7
+28,28Q328,High School for Community Leadership,11432,1,14,9,12,3,469,12,10,4,0,0,0,2,0,0,1,2,4,1,0.91,0.87,0.93,0.56,0.92,QUEENS,3,405,6
+13,13K605,George Westinghouse Career and Technical Education High School,11201,1,15,9,12,3,756,7,3,1,0,0,0,2,0,0,1,1,5,15,0.74,0.88,0.76,0.39,0.79,BROOKLYN,1,380,3
+11,11X275,High School of Computers and Technology,10467,1,8,9,12,3,569,8,7,1,0,0,0,1,0,0,1,2,4,1,0.61,0.87,0.77,0.62,0.83,BRONX,0,420,4
+30,30Q450,Long Island City High School,11106,1,8,9,12,3,2256,14,12,2,0,0,0,1,0,0,1,5,14,12,0.66,0.86,0.88,0.45,0.78,QUEENS,3,449,2
+2,02M298,Pace High School,10002,1,10,9,12,3,537,2,5,1,0,0,0,1,0,0,1,1,5,28,0.86,0.87,0.83,0.77,0.91,MANHATTAN,2,390,4
+19,19K764,The Urban Assembly School for Collaborative Healthcare,11208,1,2,9,12,3,313,9,6,2,0,0,0,2,0,0,1,1,5,11,0.78,0.87,0.76,0.56,0.78,BROOKLYN,1,380,2
+2,02M580,Richard R. Green High School of Teaching,10004,1,36,9,12,3,499,1,2,1,0,0,0,1,0,0,1,1,5,18,0.68,0.87,0.75,0.53,0.85,MANHATTAN,2,380,4
+12,12X388,Pan American International High School at Monroe,10472,1,7,9,12,3,478,5,1,1,1,0,0,2,0,0,1,1,1,9,0.79,0.88,0.96,0.59,0.94,BRONX,0,540,3
+1,01M539,"New Explorations into Science, Technology and Math High School (NEST+m)",10002,0,7,0,12,12,1734,4,7,1,0,0,0,2,0,0,1,4,13,25,0.97,0.95,0.77,0.85,0.89,MANHATTAN,2,380,9
+2,02M427,Manhattan Academy for Arts & Language,10016,1,80,9,12,3,269,2,3,1,0,0,0,2,0,0,1,1,4,12,0.52,0.86,0.78,0.43,0.82,MANHATTAN,2,394,2
+28,28Q690,High School for Law Enforcement and Public Safety,11434,1,10,9,12,3,498,3,1,1,0,0,0,1,0,0,1,1,3,13,0.8,0.89,0.57,0.63,0.64,QUEENS,3,380,3
+23,23K647,Metropolitan Diploma Plus High School,11212,1,4,0,0,0,217,1,1,1,0,0,0,1,0,0,1,1,2,1,0.78,0.66,0.84,0.56,0.91,BROOKLYN,1,364,3
+2,02M376,NYC iSchool,10013,1,14,9,12,3,457,6,3,1,0,0,0,2,0,0,1,1,4,16,0.98,0.93,0.91,0.91,0.95,MANHATTAN,2,380,9
+9,09X568,Young Women's Leadership School of the Bronx (TYWLS),10453,1,11,6,12,6,465,1,1,1,0,0,0,2,1,0,0,1,3,10,0.78,0.92,0.83,0.56,0.85,BRONX,0,430,6
+22,22K405,Midwood High School,11210,0,13,9,12,3,4058,14,13,2,0,0,0,2,0,0,1,2,19,31,0.9,0.92,0.91,0.81,0.8,BROOKLYN,1,405,6
+10,10X524,Crotona International High School,10458,1,8,9,12,3,335,2,2,1,1,0,0,2,0,0,1,1,5,1,0.63,0.83,0.72,0.15,0.69,BRONX,0,465,1
+8,08X320,Pelham Lab High School,10461,1,8,9,12,3,466,10,11,2,0,0,0,2,0,0,1,1,2,8,0.71,0.83,0.61,0.56,0.67,BRONX,0,395,2
+2,02M414,N.Y.C. Museum School,10011,1,15,9,12,3,450,4,8,1,0,0,0,1,0,0,1,3,6,12,1,0.94,0.42,0.9,0.94,MANHATTAN,2,380,8
+29,29Q327,Eagle Academy for Young Men III,11434,0,9,6,12,6,531,2,1,1,0,0,0,1,0,1,0,1,3,1,0.93,0.91,0.49,0.56,0.63,QUEENS,3,480,3
+24,24Q610,Aviation Career & Technical Education High School,11101,0,5,9,12,3,2084,11,4,2,0,0,0,2,0,0,1,1,10,26,0.97,0.97,0.86,0.68,0.91,QUEENS,3,405,7
+2,02M500,Unity Center for Urban Technologies,10016,1,80,9,12,3,255,2,3,1,0,0,0,2,0,0,1,1,4,12,0.77,0.84,0.64,0.64,0.89,MANHATTAN,2,412,3
+19,19K618,Academy of Innovative Technology,11208,1,2,9,12,3,403,9,6,2,0,0,0,2,0,0,1,2,5,18,0.74,0.88,0.89,0.48,0.89,BROOKLYN,1,410,3
+2,02M419,Landmark High School,10011,1,13,9,12,3,348,6,5,1,1,0,0,2,0,0,1,2,5,11,0.65,0.81,0.66,0.36,0.85,MANHATTAN,2,395,2
+20,20K609,Urban Assembly School for Criminal Justice,11204,1,6,6,12,6,556,1,1,1,0,0,0,2,1,0,0,1,4,8,0.93,0.9,0.72,0.81,0.86,BROOKLYN,1,380,7
+13,13K670,Benjamin Banneker Academy,11205,0,7,9,12,3,844,7,7,1,0,0,0,2,0,0,1,1,14,24,0.92,0.88,0.7,0.8,0.83,BROOKLYN,1,380,4
+9,09X231,Eagle Academy for Young Men,10457,0,7,6,12,6,511,3,1,1,0,0,0,2,0,1,0,1,6,8,0.74,0.87,0.72,0.64,0.71,BRONX,0,420,2
+28,28Q325,Hillside Arts & Letters Academy,11432,1,14,9,12,3,467,12,10,4,0,0,0,2,0,0,1,1,5,19,0.84,0.85,0.92,0.53,0.92,QUEENS,3,402,4
+11,11X265,Bronx Lab School,10467,1,8,9,12,3,399,8,7,1,1,0,0,1,0,0,1,1,5,21,0.6,0.81,0.51,0.41,0.71,BRONX,0,390,2
+19,19K659,Cypress Hills Collegiate Preparatory School,11208,1,2,9,12,3,251,9,6,2,0,0,0,2,0,0,1,1,5,22,0.69,0.89,0.78,0.51,0.9,BROOKLYN,1,380,3
+15,15K464,Park Slope Collegiate,11215,1,4,6,12,6,654,4,8,1,0,0,0,1,0,0,1,1,5,16,0.64,0.87,0.67,0.66,0.76,BROOKLYN,1,415,3
+28,28Q896,"Young Women's Leadership School, Queens (TYWLS)",11432,0,36,6,12,6,563,1,3,1,0,0,0,1,1,0,0,2,5,23,0.96,0.94,0.74,0.84,0.87,QUEENS,3,415,7
+14,14K488,Brooklyn Preparatory High School,11211,1,11,9,12,3,512,7,4,1,0,0,0,2,0,0,1,1,7,27,0.92,0.86,0.81,0.69,0.8,BROOKLYN,1,380,4
+14,14K558,Williamsburg High School for Architecture and Design,11211,1,11,9,12,3,566,7,4,1,0,0,0,2,0,0,1,1,5,14,0.95,0.91,0.97,0.56,0.96,BROOKLYN,1,427,5
+8,08X559,School for Tourism and Hospitality,10456,1,9,9,12,3,305,3,6,1,0,0,0,1,0,0,1,3,2,8,0.55,0.77,0.56,0.42,0.81,BRONX,0,405,1
+17,17K537,High School for Youth and Community Development at Erasmus,11226,1,12,9,12,3,480,10,9,3,0,0,0,2,0,0,1,1,5,24,0.79,0.88,0.86,0.39,0.8,BROOKLYN,1,420,2
+26,26Q415,Benjamin N. Cardozo High School,11364,0,5,9,12,3,3699,15,16,2,0,0,1,2,0,0,1,4,15,39,0.91,0.92,0.9,0.77,0.81,QUEENS,3,420,5
+19,19K409,East New York Family Academy,11207,0,6,6,12,6,496,2,4,1,0,0,0,2,0,0,1,2,7,18,0.95,0.88,0.69,0.68,0.85,BROOKLYN,1,380,5
+4,04M610,Young Women's Leadership School (TYWLS),10029,0,16,6,12,6,481,8,7,1,0,0,0,1,1,0,0,1,5,19,1,0.94,0.75,0.97,0.94,MANHATTAN,2,395,7
+10,10X225,Theater Arts Production Company School (TAPCo),10457,1,10,6,12,6,608,1,1,1,0,0,0,2,0,0,1,1,2,24,0.73,0.85,0.62,0.65,0.83,BRONX,0,380,4
+12,12X682,Fannie Lou Hamer Freedom High School,10460,0,8,9,12,3,473,4,4,1,1,0,0,1,0,0,1,1,5,23,0.68,0.8,0.84,0.37,0.88,BRONX,0,360,2
+24,24Q264,Academy of Finance and Enterprise,11101,1,13,9,12,3,598,5,8,1,0,0,0,2,0,0,1,1,8,21,0.94,0.93,0.7,0.77,0.9,QUEENS,3,380,7
+13,13K483,The Urban Assembly School for Law and Justice,11201,1,15,9,12,3,449,2,3,1,0,0,0,1,0,0,1,1,4,28,0.91,0.91,0.91,0.76,0.84,BROOKLYN,1,410,5
+29,29Q498,Humanities & Arts Magnet High School,11411,1,5,9,12,3,454,6,11,1,0,0,0,2,0,0,1,2,5,18,0.68,0.86,0.62,0.45,0.67,QUEENS,3,415,2
+9,09X413,Bronx High School for Medical Science,10457,1,10,6,12,6,433,8,8,1,0,0,0,2,0,0,1,1,5,6,0.91,0.93,0.54,0.83,0.75,BRONX,0,380,5
+3,03M402,The Urban Assembly School for Green Careers,10024,1,8,9,12,3,311,5,6,1,0,0,0,1,0,0,1,1,1,16,0.83,0.84,0.69,0.43,0.92,MANHATTAN,2,380,2
+27,27Q480,John Adams High School,11417,1,10,9,12,3,2281,11,13,1,0,0,0,2,0,0,1,4,10,32,0.71,0.86,0.83,0.45,0.75,QUEENS,3,449,3
+2,02M489,High School of Economics and Finance,10006,0,38,9,12,3,738,5,6,1,0,0,0,2,0,0,1,1,4,31,0.9,0.88,0.71,0.82,0.83,MANHATTAN,2,385,4
+2,02M300,The Urban Assembly School of Design and Construction,10019,1,13,9,12,3,356,6,2,1,0,0,0,2,0,0,1,1,5,1,0.59,0.83,0.68,0.47,0.82,MANHATTAN,2,435,3
+30,30Q258,Energy Tech High School,11106,1,4,9,14,5,511,2,1,1,0,1,0,2,0,0,1,1,1,27,0.93,0.94,0.63,0.56,0.85,QUEENS,3,420,4
+7,07X221,South Bronx Preparatory: A College Board School,10454,1,12,6,12,6,659,4,6,1,0,0,0,2,0,0,1,1,2,21,0.96,0.92,0.86,0.58,0.95,BRONX,0,420,5
+22,22K555,Brooklyn College Academy,11218,0,8,9,12,3,622,1,2,1,0,0,0,2,0,0,1,1,5,10,0.98,0.95,0.58,0.95,0.96,BROOKLYN,1,375,8
+21,21K344,Rachel Carson High School for Coastal Studies,11224,1,4,9,12,3,639,12,4,1,0,0,0,2,0,0,1,1,5,7,0.67,0.86,0.74,0.54,0.82,BROOKLYN,1,385,4
+2,02M600,The High School of Fashion Industries,10011,0,43,9,12,3,1590,4,10,1,0,0,0,2,0,0,1,1,8,24,0.93,0.91,0.91,0.79,0.86,MANHATTAN,2,447,5
+2,02M519,Talent Unlimited High School,10065,1,29,9,12,3,478,3,3,1,0,0,0,2,0,0,1,1,3,24,0.97,0.93,0.69,0.75,0.91,MANHATTAN,2,405,7
+2,02M507,Urban Assembly Gateway School for Technology,10019,1,24,9,12,3,445,7,5,1,0,0,0,1,0,0,1,1,5,33,0.87,0.89,0.86,0.72,0.91,MANHATTAN,2,415,4
+10,10X141,Riverdale / Kingsbridge Academy (Middle School / High School 141) (RKA),10463,0,8,6,12,6,1513,7,6,1,0,0,1,2,0,0,1,2,6,38,0.92,0.92,0.82,0.71,0.81,BRONX,0,380,5
+2,02M400,High School for Environmental Studies,10019,1,19,9,12,3,1194,7,6,1,0,0,0,1,0,0,1,4,11,22,0.8,0.85,0.84,0.67,0.84,MANHATTAN,2,430,3
+8,08X348,Schuylerville Preparatory High School,10461,1,8,9,12,3,376,10,11,2,0,0,0,2,0,0,1,1,2,10,0.67,0.87,0.56,0.56,0.67,BRONX,0,381,2
+31,31R047,CSI High School for International Studies,10314,1,13,9,12,3,495,8,10,1,0,0,0,1,0,0,1,3,8,18,0.99,0.95,0.68,0.92,0.95,STATEN ISLAND,4,495,8
+14,14K586,Lyons Community School,11206,1,7,6,12,6,496,2,2,1,1,0,0,2,0,0,1,1,5,16,0.65,0.81,0.77,0.4,0.81,BROOKLYN,1,380,1
+13,13K430,Brooklyn Technical High School,11217,0,14,9,12,3,5838,17,17,3,0,0,0,2,0,0,1,4,23,50,0.98,0.96,0.94,0.95,0.95,BROOKLYN,1,410,10
+9,09X297,Morris Academy for Collaborative Studies,10456,1,9,9,12,3,401,3,3,1,0,0,0,2,0,0,1,2,3,27,0.73,0.84,0.86,0.46,0.89,BRONX,0,380,2
+17,17K745,Brooklyn Institute for Liberal Arts (BILA),11203,1,6,9,12,3,381,7,8,1,0,0,0,2,0,0,1,1,2,12,0.97,0.93,0.82,0.64,0.86,BROOKLYN,1,420,3
+24,24Q485,Grover Cleveland High School,11385,0,11,9,12,3,1775,12,12,1,0,0,0,2,0,0,1,2,11,15,0.63,0.83,0.78,0.43,0.79,QUEENS,3,410,5
+20,20K505,Franklin Delano Roosevelt High School,11204,0,4,9,12,3,3061,12,10,2,0,0,1,2,0,0,1,2,9,33,0.68,0.89,0.86,0.51,0.82,BROOKLYN,1,396,3
+29,29Q248,Queens Preparatory Academy,11413,1,3,9,12,3,415,7,7,2,0,0,0,2,0,0,1,1,6,12,0.7,0.83,0.5,0.52,0.71,QUEENS,3,380,2
+7,07X551,The Urban Assembly Bronx Academy of Letters,10451,1,10,6,12,6,590,3,4,1,0,0,0,2,0,0,1,2,4,24,0.85,0.8,0.77,0.43,0.8,BRONX,0,470,2
+14,14K610,Automotive High School,11222,0,4,9,12,3,399,7,1,1,0,0,0,2,0,0,1,2,3,23,0.72,0.81,0.81,0.18,0.79,BROOKLYN,1,449,2
+8,08X405,Herbert H. Lehman High School,10461,1,8,9,12,3,732,10,11,2,0,0,1,2,0,0,1,2,9,15,0.59,0.83,0.79,0.35,0.67,BRONX,0,428,2
+19,19K422,Spring Creek Community School,11208,1,7,6,12,6,478,2,3,1,0,0,0,1,0,0,1,1,5,18,0.78,0.92,0.74,0.56,0.88,BROOKLYN,1,398,3
+30,30Q575,Academy of American Studies,11101,1,14,9,12,3,1038,6,7,1,0,0,0,2,0,0,1,2,10,23,0.93,0.94,0.72,0.72,0.89,QUEENS,3,385,6
+27,27Q309,Academy of Medical Technology: A College Board School,11691,1,2,6,12,6,639,8,7,1,0,0,0,2,0,0,1,1,3,5,0.73,0.86,0.8,0.32,0.81,QUEENS,3,380,3
+10,10X440,DeWitt Clinton High School,10468,1,12,9,12,3,1203,11,13,1,0,0,0,2,0,0,1,1,9,33,0.5,0.84,0.75,0.34,0.68,BRONX,0,455,2
+27,27Q334,Epic High School - North,11419,0,8,9,12,3,390,1,1,1,0,0,0,2,0,0,1,1,5,1,0.78,0.89,0.83,0.56,0.93,QUEENS,3,420,2
+1,01M450,East Side Community School,10009,1,13,6,12,6,683,3,4,1,1,0,0,2,0,0,1,1,3,30,0.92,0.94,0.95,0.77,0.94,MANHATTAN,2,420,6
+13,13K527,Urban Assembly Institute of Math and Science for Young Women,11201,1,15,6,12,6,480,2,3,1,0,0,0,1,1,0,0,1,2,32,0.78,0.87,0.53,0.62,0.77,BROOKLYN,1,380,3
+2,02M316,The Urban Assembly School of Business for Young Women,10004,1,36,9,12,3,232,1,1,1,0,0,0,1,1,0,0,1,5,20,0.75,0.83,0.24,0.49,0.81,MANHATTAN,2,380,2
+10,10X442,"Celia Cruz Bronx High School of Music, The",10468,1,15,9,12,3,427,8,7,1,0,0,0,1,0,0,1,1,5,29,0.95,0.91,0.83,0.7,0.87,BRONX,0,456,5
+24,24Q296,Pan American International High School,11373,1,5,9,12,3,449,8,9,1,1,0,0,1,0,0,1,1,2,24,0.9,0.92,0.95,0.35,0.94,QUEENS,3,460,3
+2,02M296,High School of Hospitality Management,10019,1,13,9,12,3,391,6,2,1,0,0,0,2,0,0,1,1,3,15,0.7,0.82,0.46,0.54,0.88,MANHATTAN,2,405,2
+9,09X517,Frederick Douglass Academy III Secondary School,10456,1,8,9,12,3,424,2,2,1,0,0,0,2,0,0,1,2,3,22,0.73,0.76,0.65,0.34,0.83,BRONX,0,375,4
+3,03M494,High School of Arts and Technology,10023,1,16,9,12,3,504,10,10,1,0,0,0,2,0,0,1,1,2,11,0.74,0.82,0.5,0.34,0.7,MANHATTAN,2,380,2
+30,30Q555,Newcomers High School,11101,1,14,9,12,3,911,6,3,1,0,0,1,2,0,0,1,2,2,22,0.77,0.89,0.89,0.55,0.88,QUEENS,3,420,4
+11,11X418,Bronx High School for the Visual Arts,10462,1,7,9,12,3,441,10,11,1,0,0,0,1,0,0,1,1,3,14,0.66,0.84,0.4,0.38,0.81,BRONX,0,390,2
+29,29Q283,Preparatory Academy for Writers: A College Board School,11413,1,3,6,12,6,588,7,7,2,0,0,0,2,0,0,1,1,5,9,0.9,0.85,0.73,0.59,0.83,QUEENS,3,430,5
+13,13K412,Brooklyn Community Arts & Media High School (BCAM),11205,1,8,9,12,3,425,4,2,1,0,0,0,2,0,0,1,2,4,21,0.77,0.82,0.76,0.53,0.87,BROOKLYN,1,381,1
+32,32K554,All City Leadership Secondary School,11237,1,9,6,12,6,435,5,4,1,0,0,0,2,0,0,1,2,4,1,0.97,0.93,0.85,0.73,0.98,BROOKLYN,1,405,8
+7,07X670,Health Opportunities High School,10451,1,11,9,12,3,491,3,6,1,0,0,0,1,0,0,1,3,5,15,0.49,0.77,0.86,0.53,0.88,BRONX,0,380,3
+2,02M374,Gramercy Arts High School,10003,1,44,9,12,3,491,5,3,1,0,0,0,1,0,0,1,1,7,14,0.81,0.84,0.45,0.57,0.73,MANHATTAN,2,380,4
+15,15K656,Brooklyn High School of the Arts,11217,1,11,9,12,3,867,4,8,1,0,0,0,2,0,0,1,5,9,29,0.85,0.92,0.75,0.64,0.87,BROOKLYN,1,410,4
+24,24Q550,High School for Arts and Business,11368,0,9,9,12,3,812,4,4,1,0,0,0,2,0,0,1,3,9,41,0.9,0.92,0.79,0.68,0.95,QUEENS,3,435,5
+23,23K697,Teachers Preparatory High School,11212,1,5,9,12,3,250,2,2,1,0,0,0,2,0,0,1,1,3,16,0.69,0.8,0.53,0.49,0.71,BROOKLYN,1,380,3
+13,13K674,"City Polytechnic High School of Engineering, Architecture, and Technology",11201,1,15,9,14,5,439,7,3,1,0,1,0,2,0,0,1,1,5,12,0.87,0.89,0.76,0.77,0.84,BROOKLYN,1,370,3
+2,02M432,Murray Hill Academy,10016,1,80,9,12,3,317,2,3,1,0,0,0,2,0,0,1,1,3,22,0.78,0.79,0.76,0.56,0.9,MANHATTAN,2,380,3
+2,02M542,Manhattan Bridges High School,10019,1,13,9,12,3,517,6,2,1,0,0,0,2,0,0,1,1,5,26,0.85,0.92,0.86,0.78,0.9,MANHATTAN,2,420,5
+2,02M288,Food and Finance High School,10019,1,13,9,12,3,378,6,2,1,0,0,0,2,0,0,1,1,1,22,0.91,0.9,0.51,0.67,0.77,MANHATTAN,2,380,4
+18,18K642,Urban Action Academy,11236,1,7,9,12,3,278,9,8,1,0,0,0,2,0,0,1,1,5,15,0.58,0.81,0.68,0.33,0.81,BROOKLYN,1,380,1
+3,03M492,"High School for Law, Advocacy and Community Justice",10023,1,16,9,12,3,466,10,10,1,0,0,0,2,0,0,1,1,7,20,0.73,0.84,0.73,0.63,0.79,MANHATTAN,2,410,3
+8,08X376,Antonia Pantoja Preparatory Academy: A College Board School,10473,1,6,6,12,6,404,5,7,1,0,0,0,2,0,0,1,1,3,11,0.6,0.8,0.67,0.39,0.77,BRONX,0,380,3
+9,09X329,DreamYard Preparatory School,10457,1,10,9,12,3,266,8,8,1,0,0,0,2,0,0,1,1,5,14,0.68,0.84,0.84,0.33,0.85,BRONX,0,445,1
+24,24Q600,Queens Technical High School,11101,0,5,9,12,3,1546,6,6,1,0,0,0,2,0,0,1,1,10,25,0.84,0.9,0.89,0.62,0.82,QUEENS,3,480,3
+2,02M543,New Design High School,10002,1,9,9,12,3,427,7,7,1,0,0,0,2,0,0,1,1,3,16,0.92,0.86,0.69,0.58,0.92,MANHATTAN,2,380,4
+18,18K569,Kurt Hahn Expeditionary Learning School,11203,1,6,9,12,3,353,9,8,1,1,0,0,2,0,0,1,1,1,1,0.86,0.89,0.84,0.43,0.79,BROOKLYN,1,390,3
+2,02M475,Stuyvesant High School,10282,1,29,9,12,3,3336,18,17,3,0,0,0,1,0,0,1,7,18,17,0.98,0.97,0.95,0.98,0.97,MANHATTAN,2,455,10
+31,31R455,Tottenville High School,10312,1,7,9,12,3,3808,17,18,1,0,0,0,2,0,0,1,3,16,38,0.89,0.91,0.91,0.62,0.81,STATEN ISLAND,4,380,4
+11,11X544,High School for Contemporary Arts,10467,1,8,9,12,3,446,8,7,1,0,0,0,1,0,0,1,2,3,8,0.75,0.86,0.55,0.33,0.7,BRONX,0,377,2
+10,10X284,Bronx School of Law and Finance,10463,1,10,9,12,3,380,10,11,2,0,0,0,2,0,0,1,2,4,12,0.77,0.8,0.6,0.4,0.65,BRONX,0,380,2
+2,02M308,Lower Manhattan Arts Academy,10002,1,9,9,12,3,329,7,7,1,0,0,0,2,0,0,1,1,5,13,0.81,0.88,0.86,0.58,0.86,MANHATTAN,2,390,3
+13,13K499,ACORN Community High School,11238,0,10,9,12,3,193,9,6,1,0,0,0,2,0,0,1,2,4,14,0.74,0.8,0.38,0.54,0.83,BROOKLYN,1,385,3
+11,11X299,Astor Collegiate Academy,10469,1,6,9,12,3,476,10,11,1,0,0,0,2,0,0,1,1,3,11,0.8,0.86,0.53,0.6,0.67,BRONX,0,503,3
+27,27Q314,Epic High School - South,11420,1,5,9,12,3,329,1,1,1,0,0,0,2,0,0,1,1,5,16,0.78,0.84,0.44,0.56,0.88,QUEENS,3,380,2
+12,12X479,Bronx Career and College Preparatory High School,10456,1,12,9,12,3,254,1,1,1,0,0,0,1,0,0,1,1,4,10,0.43,0.76,0.76,0.29,0.82,BRONX,0,380,2
+2,02M449,Vanguard High School,10065,1,29,9,12,3,446,3,3,1,1,0,0,2,0,0,1,2,6,20,0.74,0.87,0.85,0.51,0.93,MANHATTAN,2,390,3
+12,12X271,East Bronx Academy for the Future,10460,0,8,6,12,6,671,3,4,1,0,0,0,1,0,0,1,1,3,17,0.78,0.79,0.67,0.57,0.82,BRONX,0,412,3
+12,12X242,Mott Hall V,10472,1,7,6,12,6,682,3,5,1,0,0,0,1,0,0,1,2,3,5,0.89,0.88,0.8,0.69,0.92,BRONX,0,390,4
+28,28Q686,Queens Metropolitan High School,11375,1,11,9,12,3,1091,8,8,1,0,0,0,1,0,0,1,3,8,19,0.86,0.92,0.84,0.71,0.92,QUEENS,3,380,4
+6,06M346,Community Health Academy of the Heights,10032,0,10,6,12,6,703,3,4,1,0,0,0,1,0,0,1,1,6,1,0.79,0.79,0.84,0.54,0.9,MANHATTAN,2,405,4
+27,27Q262,Channel View School for Research,11694,1,4,6,12,6,888,6,6,1,0,0,0,2,0,0,1,1,8,23,0.93,0.89,0.8,0.73,0.87,QUEENS,3,380,5
+10,10X433,High School for Teaching and the Professions,10468,1,15,9,12,3,447,8,7,1,0,0,0,1,0,0,1,1,5,5,0.81,0.82,0.79,0.41,0.84,BRONX,0,376,2
+18,18K629,Cultural Academy for the Arts and Sciences,11203,1,6,9,12,3,319,9,8,1,0,0,0,2,0,0,1,1,2,19,0.68,0.87,0.69,0.38,0.8,BROOKLYN,1,420,2
+6,06M211,Inwood Early College for Health and Information Technologies,10034,1,8,9,14,5,376,1,2,1,0,1,0,2,0,0,1,1,5,23,0.78,0.91,0.68,0.56,0.88,MANHATTAN,2,380,3
+17,17K590,Medgar Evers College Preparatory School,11225,0,6,6,12,6,1257,6,7,1,0,0,0,1,0,0,1,3,17,30,0.98,0.89,0.67,0.8,0.71,BROOKLYN,1,503,7
+14,14K685,El Puente Academy for Peace and Justice,11211,0,12,9,12,3,236,1,1,1,1,0,0,2,0,0,1,1,5,17,0.56,0.82,0.82,0.47,0.96,BROOKLYN,1,390,1
+10,10X445,"Bronx High School of Science, The",10468,0,12,9,12,3,2995,17,19,2,0,0,0,2,0,0,1,6,23,24,1,0.97,0.94,0.98,0.92,BRONX,0,465,10
+9,09X252,Mott Hall Bronx High School,10457,1,7,9,12,3,387,4,4,1,0,0,0,1,0,0,1,1,5,18,0.8,0.85,0.77,0.54,0.86,BRONX,0,404,3
+20,20K485,High School of Telecommunication Arts and Technology,11220,1,28,9,12,3,1278,9,8,1,0,0,0,2,0,0,1,1,11,1,0.88,0.93,0.85,0.71,0.92,BROOKLYN,1,420,3
+2,02M615,Chelsea Career and Technical Education High School,10013,1,14,9,12,3,430,6,3,1,0,0,0,2,0,0,1,1,6,9,0.75,0.86,0.66,0.57,0.91,MANHATTAN,2,440,5
+9,09X412,Bronx High School of Business,10457,1,10,9,12,3,284,8,8,1,0,0,0,2,0,0,1,1,3,1,0.69,0.82,0.69,0.28,0.68,BRONX,0,435,2
+2,02M305,The Urban Assembly Academy of Government and Law,10002,1,9,9,12,3,307,7,7,1,0,0,0,2,0,0,1,1,3,15,0.84,0.84,0.55,0.61,0.84,MANHATTAN,2,433,3
+17,17K548,Brooklyn School for Music & Theatre,11225,1,6,9,12,3,296,7,5,2,0,0,0,2,0,0,1,1,5,13,0.74,0.83,0.61,0.55,0.84,BROOKLYN,1,378,2
+19,19K660,W. H. Maxwell Career and Technical Education High School,11207,1,7,9,12,3,407,2,5,1,0,0,0,2,0,0,1,1,1,24,0.68,0.76,0.72,0.33,0.81,BROOKLYN,1,438,2
+24,24Q520,Middle College High School at LaGuardia Community College,11101,1,9,9,12,3,510,5,6,1,1,0,0,1,0,0,1,4,5,9,0.73,0.92,0.78,0.77,0.93,QUEENS,3,380,3
+10,10X342,International School for Liberal Arts,10468,1,15,6,12,6,523,8,7,1,0,0,0,1,0,0,1,1,3,6,0.77,0.91,0.89,0.47,0.88,BRONX,0,405,4
+14,14K071,Juan Morel Campos Secondary School,11206,1,12,6,12,6,534,3,2,1,0,0,0,2,0,0,1,1,3,14,0.66,0.87,0.71,0.23,0.8,BROOKLYN,1,449,2
+26,26Q315,Business Technology Early College High School (BTECH),11427,1,8,9,14,5,422,6,8,1,0,1,0,1,0,0,1,1,2,26,0.78,0.9,0.64,0.56,0.75,QUEENS,3,380,3
+10,10X439,Bronx High School for Law and Community Service,10458,1,15,9,12,3,409,4,6,1,0,0,0,1,0,0,1,1,6,25,0.85,0.82,0.82,0.55,0.83,BRONX,0,440,3
+2,02M416,Eleanor Roosevelt High School,10021,0,13,9,12,3,541,5,9,1,0,0,0,1,0,0,1,2,13,30,1,0.96,0.94,0.9,0.98,MANHATTAN,2,380,10
+27,27Q324,Rockaway Park High School for Environmental Sustainability,11694,1,4,9,12,3,303,6,6,1,0,0,0,2,0,0,1,1,5,12,0.72,0.81,0.59,0.3,0.75,QUEENS,3,380,2
+19,19K510,World Academy for Total Community Health High School (WATCH),11207,1,4,9,12,3,262,8,5,1,0,0,0,2,0,0,1,1,3,22,0.67,0.81,0.75,0.52,0.81,BROOKLYN,1,375,2
+13,13K594,Gotham Professional Arts Academy,11238,1,10,9,12,3,168,9,6,1,1,0,0,2,0,0,1,1,5,8,0.55,0.78,0.64,0.5,0.76,BROOKLYN,1,380,3
+15,15K519,Cobble Hill School of American Studies,11201,0,14,9,12,3,584,2,1,1,0,0,0,2,0,0,1,2,5,27,0.79,0.8,0.56,0.55,0.84,BROOKLYN,1,420,3
+2,02M520,Murry Bergtraum High School for Business Careers,10038,1,33,9,12,3,271,10,10,1,0,0,0,1,0,0,1,1,3,8,0.54,0.83,0.73,0.39,0.8,MANHATTAN,2,380,2
+9,09X263,Validus Preparatory Academy,10457,1,7,9,12,3,372,4,4,1,0,0,0,1,0,0,1,1,4,12,0.64,0.79,0.69,0.45,0.9,BRONX,0,380,2
+13,13K419,"Science Skills Center High School for Science, Technology and the Creative Arts",11201,1,14,9,12,3,562,3,3,1,0,0,0,2,0,0,1,2,8,28,0.84,0.93,0.65,0.68,0.76,BROOKLYN,1,453,4
+21,21K525,Edward R. Murrow High School,11230,1,8,9,12,3,3789,5,6,1,0,0,1,2,0,0,1,6,15,14,0.8,0.91,0.88,0.64,0.86,BROOKLYN,1,400,3
+30,30Q286,"Young Women's Leadership School, Astoria (TYWLS)",11102,0,7,6,12,6,565,1,7,1,0,0,0,2,1,0,0,1,6,30,0.96,0.94,0.82,0.92,0.95,QUEENS,3,390,7
+8,08X349,Bronx River High School,10461,1,8,9,12,3,405,10,11,2,0,0,0,2,0,0,1,1,2,14,0.73,0.83,0.66,0.56,0.77,BRONX,0,380,2
+23,23K644,Eagle Academy for Young Men II,11233,1,9,6,12,6,647,3,1,1,0,0,0,2,0,1,0,1,3,1,0.96,0.9,0.94,0.55,0.89,BROOKLYN,1,375,3
+16,16K455,Boys and Girls High School,11213,1,8,9,12,3,428,9,6,1,0,0,1,2,0,0,1,2,3,22,0.63,0.85,0.82,0.25,0.81,BROOKLYN,1,455,2
+28,28Q310,Queens Collegiate: A College Board School,11432,1,14,6,12,6,671,12,10,4,0,0,0,2,0,0,1,1,4,13,0.88,0.89,0.65,0.63,0.79,QUEENS,3,380,5
+17,17K382,Academy for College Preparation and Career Exploration: A College Board School,11226,1,12,6,12,6,422,10,9,3,0,0,0,2,0,0,1,1,3,13,0.64,0.84,0.67,0.49,0.77,BROOKLYN,1,380,3
+30,30Q580,Baccalaureate School for Global Education,11106,0,4,7,12,5,540,2,3,1,0,0,0,2,0,0,1,3,5,22,0.99,0.95,0.64,0.95,0.95,QUEENS,3,420,9
+25,25Q263,Flushing International High School,11355,1,14,9,12,3,442,4,3,1,1,0,0,2,0,0,1,1,5,19,0.65,0.91,0.86,0.65,0.87,QUEENS,3,410,2
+8,08X561,Bronx Compass High School,10473,1,6,9,12,3,457,5,7,1,0,0,0,2,0,0,1,2,1,12,0.48,0.81,0.66,0.45,0.76,BRONX,0,380,2
+2,02M551,Urban Assembly New York Harbor School,10004,0,11,9,12,3,534,1,1,1,0,0,0,2,0,0,1,3,3,12,0.77,0.91,0.88,0.57,0.96,MANHATTAN,2,390,4
+21,21K690,Brooklyn Studio Secondary School,11214,1,6,6,12,6,942,5,5,1,0,0,0,2,0,0,1,3,2,15,0.85,0.87,0.63,0.65,0.79,BROOKLYN,1,380,5
+30,30Q501,Frank Sinatra School of the Arts High School,11106,1,4,9,12,3,831,2,6,1,0,0,0,1,0,0,1,1,9,24,0.93,0.93,0.87,0.95,0.96,QUEENS,3,410,6
+11,11X513,New World High School,10466,1,4,9,12,3,403,4,5,1,0,0,0,1,0,0,1,1,5,1,0.88,0.93,0.88,0.77,0.87,BRONX,0,425,3
+2,02M438,International High School at Union Square,10003,1,44,9,12,3,360,5,3,1,1,0,0,1,0,0,1,1,5,25,0.66,0.87,0.85,0.52,0.87,MANHATTAN,2,360,2
+10,10X374,Knowledge and Power Preparatory Academy International High School (KAPPA),10458,1,15,9,12,3,488,4,6,1,0,0,0,1,0,0,1,2,1,18,0.91,0.88,0.93,0.64,0.94,BRONX,0,380,4
+24,24Q293,Civic Leadership Academy,11373,1,5,9,12,3,529,2,2,1,0,0,0,1,0,0,1,2,5,10,0.96,0.9,0.57,0.76,0.94,QUEENS,3,380,8
+31,31R460,Susan E. Wagner High School,10314,0,3,9,12,3,3284,14,17,2,0,0,0,1,0,0,1,4,9,35,0.86,0.9,0.93,0.73,0.83,STATEN ISLAND,4,380,4
+9,09X350,New Directions Secondary School,10457,1,10,6,12,6,234,8,8,1,0,0,0,2,0,0,1,1,5,6,0.78,0.65,0.84,0.56,0.86,BRONX,0,380,1
+14,14K474,PROGRESS High School for Professional Careers,11211,1,5,9,12,3,766,7,6,1,0,0,0,2,0,0,1,2,6,17,0.78,0.84,0.75,0.42,0.8,BROOKLYN,1,410,2
+10,10X696,High School of American Studies at Lehman College,10468,0,12,9,12,3,400,6,5,1,0,0,0,1,0,0,1,3,7,39,0.99,0.97,0.83,1,0.99,BRONX,0,420,10
+30,30Q301,Academy for Careers in Television and Film (ACTV),11101,1,4,9,12,3,565,3,4,1,0,1,0,1,0,0,1,2,6,11,0.98,0.93,0.8,0.81,0.9,QUEENS,3,390,6
+2,02M422,Quest to Learn,10011,1,13,6,12,6,586,6,5,1,0,0,0,2,0,0,1,2,5,6,0.84,0.88,0.72,0.56,0.74,MANHATTAN,2,380,4
+10,10X353,World View High School,10468,1,12,9,12,3,495,11,13,1,0,0,0,2,0,0,1,3,4,8,0.86,0.89,0.75,0.56,0.83,BRONX,0,384,3
+8,08X269,Bronx Studio School for Writers and Artists,10459,0,11,6,12,6,643,5,5,1,0,0,0,2,0,0,1,1,5,13,0.64,0.84,0.72,0.5,0.82,BRONX,0,381,4
+29,29Q313,Benjamin Franklin High School for Finance & Information Technology,11411,1,5,9,12,3,397,6,11,1,0,0,0,2,0,0,1,1,3,10,0.78,0.87,0.82,0.56,0.83,QUEENS,3,450,3
+12,12X684,Wings Academy,10460,0,8,9,12,3,491,2,2,1,0,0,0,1,0,0,1,2,6,1,0.53,0.81,0.58,0.35,0.74,BRONX,0,380,2
+19,19K583,Multicultural High School,11208,1,2,9,12,3,243,9,6,2,0,0,0,2,0,0,1,1,4,24,0.62,0.9,0.85,0.49,0.92,BROOKLYN,1,400,2
+8,08X432,Bronx Bridges High School,10473,1,6,9,12,3,341,1,1,1,0,0,0,2,0,0,1,1,3,1,0.58,0.81,0.69,0.42,0.78,BRONX,0,465,1
+25,25Q525,Townsend Harris High School,11367,1,10,9,12,3,1141,13,16,1,0,0,0,1,0,0,1,5,18,26,0.99,0.97,0.93,1,0.96,QUEENS,3,405,10
+2,02M393,Business of Sports School (BOSS),10019,1,24,9,12,3,426,7,5,1,0,0,0,1,0,0,1,1,4,21,0.82,0.84,0.85,0.63,0.88,MANHATTAN,2,382,3
+14,14K454,The Williamsburg High School of Arts and Technology,11206,1,7,9,12,3,269,2,2,1,0,0,0,2,0,0,1,1,1,1,0.68,0.85,0.68,0.32,0.88,BROOKLYN,1,450,2
+2,02M546,Academy for Software Engineering (AFSE),10003,1,44,9,12,3,460,5,3,1,0,0,0,1,0,0,1,1,4,15,0.85,0.9,0.78,0.82,0.87,MANHATTAN,2,380,4
+29,29Q259,Pathways College Preparatory School: A College Board School,11412,1,4,6,12,6,583,2,3,1,0,0,0,2,0,0,1,1,6,13,0.66,0.91,0.64,0.57,0.71,QUEENS,3,380,3
+19,19K502,FDNY-Captain Vernon A. Richard High School for Fire and Life Safety,11207,1,4,9,12,3,333,8,5,1,0,0,0,2,0,0,1,1,3,9,0.71,0.8,0.73,0.32,0.77,BROOKLYN,1,420,1
+18,18K566,Brooklyn Generation School,11236,1,5,9,12,3,195,9,8,1,0,0,0,2,0,0,1,1,2,1,0.75,0.91,0.78,0.51,0.77,BROOKLYN,1,410,2
+9,09X327,Comprehensive Model School Project M.S. 327,10452,1,10,6,12,6,734,2,2,1,0,0,0,1,0,0,1,1,2,16,0.83,0.88,0.75,0.72,0.89,BRONX,0,435,5
+26,26Q430,Francis Lewis High School,11365,1,11,9,12,3,4557,13,16,1,0,0,0,2,0,0,1,7,18,44,0.89,0.92,0.94,0.75,0.89,QUEENS,3,405,6
+14,14K561,Williamsburg Preparatory School,11211,1,11,9,12,3,676,7,4,1,0,0,0,2,0,0,1,1,6,27,0.95,0.9,0.82,0.74,0.85,BROOKLYN,1,390,5
+21,21K572,Expeditionary Learning School for Community Leaders,11214,1,8,9,12,3,347,13,11,1,1,0,0,2,0,0,1,1,6,18,0.84,0.87,0.88,0.7,0.88,BROOKLYN,1,410,4
+10,10X213,Bronx Engineering and Technology Academy,10463,1,10,9,12,3,399,10,11,2,0,0,0,2,0,0,1,1,5,11,0.77,0.82,0.66,0.53,0.79,BRONX,0,495,2
+7,07X495,University Heights Secondary School,10455,1,13,9,12,3,491,10,6,2,1,0,0,2,0,0,1,1,3,39,0.98,0.93,0.91,0.78,0.9,BRONX,0,375,9
+32,32K556,Bushwick Leaders High School for Academic Excellence,11221,0,9,9,12,3,281,3,4,1,0,0,0,2,0,0,1,1,4,13,0.73,0.81,0.67,0.42,0.87,BROOKLYN,1,390,2
+2,02M459,Manhattan International High School,10065,1,29,9,12,3,337,3,3,1,1,0,0,2,0,0,1,1,5,19,0.74,0.89,0.86,0.56,0.93,MANHATTAN,2,380,2
+28,28Q440,Forest Hills High School,11375,0,11,9,12,3,3783,11,11,1,0,0,0,2,0,0,1,7,17,39,0.88,0.9,0.91,0.73,0.84,QUEENS,3,390,2
+9,09X260,Bronx Center for Science and Mathematics,10456,1,7,9,12,3,463,4,5,1,0,0,0,2,0,0,1,1,6,18,0.92,0.91,0.82,0.75,0.93,BRONX,0,478,5
+9,09X403,Bronx International High School,10456,1,9,9,12,3,414,3,3,1,1,0,0,2,0,0,1,3,5,15,0.8,0.8,0.83,0.41,0.84,BRONX,0,388,2
+28,28Q680,Queens Gateway to Health Sciences Secondary School,11432,1,12,6,12,6,690,3,6,1,0,0,0,1,0,0,1,1,13,1,0.96,0.95,0.26,0.92,0.82,QUEENS,3,410,8
+20,20K490,Fort Hamilton High School,11209,0,6,9,12,3,4582,10,14,1,0,0,0,2,0,0,1,6,17,1,0.75,0.9,0.91,0.7,0.8,BROOKLYN,1,405,4
+5,05M148,Eagle Academy for Young Men of Harlem,10030,1,14,6,12,6,318,3,2,1,0,0,0,2,0,1,0,1,5,13,0.78,0.89,0.75,0.56,0.78,MANHATTAN,2,397,2
+2,02M411,Baruch College Campus High School,10010,0,69,9,12,3,460,4,5,1,0,0,0,1,0,0,1,1,7,22,1,0.97,0.75,0.94,0.95,MANHATTAN,2,380,9
+7,07X527,Bronx Leadership Academy II High School,10451,1,12,9,12,3,513,8,7,1,0,0,0,1,0,0,1,2,2,24,0.73,0.84,0.85,0.64,0.83,BRONX,0,406,2
+17,17K546,High School for Public Service: Heroes of Tomorrow,11203,1,6,9,12,3,454,7,8,1,0,0,0,2,0,0,1,1,4,33,0.95,0.93,0.79,0.84,0.86,BROOKLYN,1,380,6
+9,09X564,Claremont International High School,10457,1,10,9,12,3,382,3,3,1,1,0,0,2,0,0,1,1,1,13,0.62,0.84,0.92,0.49,0.87,BRONX,0,399,1
+6,06M293,City College Academy of the Arts,10040,1,7,6,12,6,602,2,3,1,0,0,0,1,0,0,1,6,5,1,0.97,0.94,0.58,0.88,0.89,MANHATTAN,2,465,7
+31,31R605,Staten Island Technical High School,10306,0,14,9,12,3,1320,15,15,2,0,0,0,1,0,0,1,1,15,16,1,0.97,0.94,0.88,0.99,STATEN ISLAND,4,405,10
+11,11X508,Bronxdale High School,10469,1,6,9,12,3,453,10,11,1,0,0,0,2,0,0,1,1,4,29,0.76,0.84,0.87,0.5,0.85,BRONX,0,428,2
+2,02M630,Art and Design High School,10019,1,74,9,12,3,1447,7,5,1,0,0,0,1,0,0,1,2,13,25,0.85,0.9,0.84,0.66,0.92,MANHATTAN,2,380,4
+2,02M533,Union Square Academy for Health Sciences,10003,1,44,9,12,3,398,5,3,1,0,0,0,1,0,0,1,1,6,12,0.87,0.88,0.72,0.79,0.81,MANHATTAN,2,380,2
+24,24Q585,Maspeth High School,11373,1,9,9,12,3,1196,7,15,1,0,0,0,1,0,0,1,2,14,30,0.98,0.92,0.92,0.84,0.94,QUEENS,3,380,6
+4,04M555,Central Park East High School,10029,1,17,9,12,3,496,8,7,1,0,0,0,2,0,0,1,1,6,23,0.97,0.95,0.9,0.88,0.98,MANHATTAN,2,380,7
+9,09X241,The Urban Assembly School for Applied Math and Science,10457,1,7,6,12,6,616,4,4,1,0,0,0,1,0,0,1,2,1,15,0.86,0.86,0.72,0.76,0.81,BRONX,0,390,4
+31,31R440,New Dorp High School,10306,1,16,9,12,3,3045,12,15,2,0,0,0,2,0,0,1,2,7,44,0.8,0.87,0.87,0.56,0.81,STATEN ISLAND,4,380,4
+12,12X550,High School of World Cultures,10472,1,7,9,12,3,448,5,1,1,0,0,0,2,0,0,1,3,2,6,0.39,0.8,0.77,0.21,0.83,BRONX,0,480,1
+25,25Q285,World Journalism Preparatory: A College Board School,11358,1,7,6,12,6,567,13,16,1,0,0,0,2,0,0,1,1,6,21,0.97,0.93,0.39,0.85,0.77,QUEENS,3,380,6
+25,25Q425,John Bowne High School,11367,0,10,9,12,3,3601,12,11,3,0,0,0,2,0,0,1,4,15,49,0.73,0.86,0.83,0.55,0.78,QUEENS,3,400,3
+28,28Q505,Hillcrest High School,11432,0,31,9,12,3,3367,10,11,2,0,0,0,2,0,0,1,2,9,34,0.73,0.87,0.96,0.59,0.91,QUEENS,3,450,9
+31,31R080,The Michael J. Petrides School,10301,0,5,0,12,12,1313,13,8,1,0,0,1,2,0,0,1,2,6,19,0.93,0.92,0.82,0.59,0.82,STATEN ISLAND,4,380,5
+10,10X437,Fordham High School for the Arts,10458,1,15,9,12,3,356,4,6,1,0,0,0,1,0,0,1,1,7,15,0.93,0.91,0.81,0.72,0.89,BRONX,0,470,4
+19,19K504,High School for Civil Rights,11207,1,4,9,12,3,264,8,5,1,0,0,0,2,0,0,1,1,4,1,0.64,0.74,0.81,0.34,0.88,BROOKLYN,1,435,1
+5,05M157,The Urban Assembly School for Global Commerce,10035,1,21,9,12,3,241,1,1,1,0,0,0,1,0,0,1,2,3,13,0.75,0.85,0.65,0.56,0.86,MANHATTAN,2,390,1
+9,09X324,Bronx Early College Academy for Teaching & Learning,10456,1,10,6,12,6,522,1,2,1,0,0,0,2,0,0,1,1,5,13,0.82,0.85,0.59,0.72,0.85,BRONX,0,420,3
+15,15K463,Secondary School for Journalism,11215,1,4,9,12,3,215,4,8,1,0,0,0,1,0,0,1,1,2,15,0.65,0.84,0.7,0.61,0.76,BROOKLYN,1,381,2
+26,26Q566,"Queens High School of Teaching, Liberal Arts and the Sciences",11426,1,4,9,12,3,1073,8,13,2,0,0,0,1,0,0,1,1,6,22,0.91,0.91,0.65,0.79,0.8,QUEENS,3,420,4
+11,11X455,Harry S Truman High School,10475,1,10,9,12,3,2000,10,9,1,0,0,0,2,0,0,1,4,9,26,0.76,0.9,0.89,0.38,0.78,BRONX,0,380,3
+8,08X282,Women's Academy of Excellence,10473,1,5,9,12,3,281,3,6,1,0,0,0,2,1,0,0,1,5,23,0.7,0.75,0.49,0.42,0.74,BRONX,0,385,2
+12,12X521,"Metropolitan Soundview High School, The",10472,1,7,9,12,3,429,5,1,1,0,0,0,2,0,0,1,2,4,17,0.63,0.79,0.69,0.53,0.77,BRONX,0,395,2
+22,22K535,Leon M. Goldstein High School for the Sciences,11235,1,6,9,12,3,1011,7,7,1,0,0,0,1,0,0,1,4,17,24,0.94,0.96,0.81,0.75,0.9,BROOKLYN,1,413,8
+29,29Q326,Cambria Heights Academy,11423,0,12,9,12,3,353,2,3,1,0,0,0,2,0,0,1,2,5,19,0.86,0.86,0.71,0.75,0.87,QUEENS,3,380,3
+5,05M362,Columbia Secondary School,10027,1,13,6,12,6,702,3,5,1,0,0,0,2,0,0,1,8,5,26,1,0.94,0.81,0.88,0.91,MANHATTAN,2,390,9
+15,15K448,Brooklyn Collaborative Studies,11231,1,13,6,12,6,681,3,3,1,1,0,0,2,0,0,1,4,5,17,0.9,0.84,0.73,0.74,0.86,BROOKLYN,1,380,3
+27,27Q351,Rockaway Collegiate High School,11694,1,4,9,12,3,329,6,6,1,0,0,0,2,0,0,1,1,4,17,0.66,0.82,0.56,0.39,0.76,QUEENS,3,380,2
+10,10X549,Discovery High School,10468,1,15,9,12,3,456,8,7,1,0,0,0,1,0,0,1,1,5,1,0.8,0.88,0.74,0.46,0.84,BRONX,0,420,5
+19,19K639,Brooklyn Lab School,11208,1,2,9,12,3,384,9,6,2,0,0,0,2,0,0,1,1,4,26,0.63,0.79,0.77,0.42,0.77,BROOKLYN,1,390,1
+27,27Q650,"High School for Construction Trades, Engineering and Architecture",11416,1,9,9,12,3,1027,4,9,1,0,0,0,1,0,0,1,1,10,22,0.98,0.94,0.76,0.82,0.88,QUEENS,3,380,5
+17,17K408,Academy of Hospitality and Tourism,11226,1,12,9,12,3,208,10,9,3,0,0,0,2,0,0,1,1,1,24,0.53,0.82,0.83,0.3,0.79,BROOKLYN,1,380,2
+19,19K683,School for Classics High School,11208,1,7,9,12,3,287,1,1,1,0,0,0,2,0,0,1,1,5,12,0.73,0.84,0.62,0.28,0.77,BROOKLYN,1,380,2
+15,15K429,Digital Arts and Cinema Technology High School,11201,1,9,9,12,3,206,2,3,1,0,0,0,2,0,0,1,1,4,14,0.69,0.89,0.66,0.71,0.78,BROOKLYN,1,380,2
+24,24Q560,"Robert F. Wagner, Jr. Secondary School for Arts and Technology",11101,0,10,6,12,6,665,5,6,1,0,0,0,2,0,0,1,1,6,18,0.93,0.92,0.86,0.82,0.93,QUEENS,3,381,5
+17,17K528,The High School for Global Citizenship,11225,1,6,9,12,3,197,7,5,2,0,0,0,2,0,0,1,2,1,23,0.61,0.9,0.72,0.33,0.75,BROOKLYN,1,470,2
+17,17K751,Academy for Health Careers,11213,1,8,9,12,3,359,8,4,1,0,0,0,2,0,0,1,2,5,1,0.83,0.83,0.44,0.56,0.87,BROOKLYN,1,375,3
+15,15K497,The Boerum Hill School for International Studies,11201,1,9,6,12,6,632,2,3,1,0,0,0,2,0,0,1,1,1,24,0.78,0.8,0.79,0.56,0.85,BROOKLYN,1,380,3
+4,04M372,Esperanza Preparatory Academy,10029,1,13,6,12,6,559,3,1,1,0,0,0,2,0,0,1,1,3,13,0.73,0.86,0.75,0.41,0.84,MANHATTAN,2,420,2
+9,09X543,High School for Violin and Dance,10456,1,9,9,12,3,264,3,3,1,0,0,0,2,0,0,1,4,2,10,0.67,0.71,0.56,0.43,0.75,BRONX,0,420,2
+2,02M425,Leadership and Public Service High School,10006,0,38,9,12,3,523,1,2,1,0,0,0,2,0,0,1,1,9,12,0.7,0.83,0.57,0.44,0.86,MANHATTAN,2,410,2
+32,32K403,Academy for Environmental Leadership,11237,1,10,9,12,3,272,4,4,1,0,0,0,2,0,0,1,2,6,7,0.7,0.8,0.57,0.44,0.8,BROOKLYN,1,380,2
+32,32K403,Academy for Environmental Leadership,11237,1,10,9,12,3,272,4,4,1,0,0,0,2,0,0,1,2,6,7,0.7,0.8,0.57,0.44,0.8,BROOKLYN,1,380,2
+32,32K168,"Brooklyn School for Math and Research (B-SMARt), The",11237,1,10,9,12,3,269,4,4,1,0,0,0,2,0,0,1,1,5,12,0.89,0.88,0.75,0.68,0.84,BROOKLYN,1,450,2
+32,32K168,"Brooklyn School for Math and Research (B-SMARt), The",11237,1,10,9,12,3,269,4,4,1,0,0,0,2,0,0,1,1,5,12,0.89,0.88,0.75,0.68,0.84,BROOKLYN,1,450,2
+32,32K552,The Academy of Urban Planning and Engineering,11237,1,10,9,12,3,197,4,4,1,0,0,0,2,0,0,1,1,5,15,0.79,0.89,0.74,0.34,0.82,BROOKLYN,1,455,2
+32,32K552,The Academy of Urban Planning and Engineering,11237,1,10,9,12,3,197,4,4,1,0,0,0,2,0,0,1,1,5,15,0.79,0.89,0.74,0.34,0.82,BROOKLYN,1,455,2
+32,32K549,"Brooklyn School for Social Justice, The",11237,1,10,9,12,3,364,4,4,1,0,0,0,2,0,0,1,1,3,19,0.69,0.78,0.64,0.48,0.74,BROOKLYN,1,380,2
+32,32K549,"Brooklyn School for Social Justice, The",11237,1,10,9,12,3,364,4,4,1,0,0,0,2,0,0,1,1,3,19,0.69,0.78,0.64,0.48,0.74,BROOKLYN,1,380,2
+16,16K765,Nelson Mandela High School,11213,1,8,9,12,3,273,9,6,1,0,0,0,2,0,0,1,1,3,1,0.78,0.78,0.6,0.56,0.81,BROOKLYN,1,420,2
+11,11X514,The Bronxwood Preparatory Academy,10466,1,4,9,12,3,405,4,5,1,0,0,0,1,0,0,1,1,2,3,0.64,0.91,0.5,0.39,0.76,BRONX,0,375,2
+29,29Q243,Institute for Health Professions at Cambria Heights,11411,1,5,9,12,3,420,6,11,1,1,0,0,2,0,0,1,1,5,19,0.89,0.89,0.78,0.56,0.86,QUEENS,3,414,3
+6,06M467,High School for Law and Public Service,10040,1,10,9,12,3,544,6,8,1,0,0,0,2,0,0,1,1,8,16,0.73,0.88,0.83,0.42,0.79,MANHATTAN,2,465,2
+7,07X548,Careers In Sports High School,10451,1,12,9,12,3,515,8,7,1,0,0,0,1,0,0,1,2,4,12,0.72,0.77,0.81,0.57,0.88,BRONX,0,380,2
+13,13K439,Brooklyn International High School,11201,1,14,9,12,3,354,2,2,1,1,0,0,2,0,0,1,1,5,25,0.8,0.92,0.92,0.63,0.89,BROOKLYN,1,380,3
+7,07X522,Bronx Design and Construction Academy,10451,1,15,9,12,3,504,9,3,1,0,0,0,2,0,0,1,2,1,14,0.54,0.76,0.67,0.38,0.51,BRONX,0,460,2
+10,10X351,Bronx Collaborative High School,10468,1,12,9,12,3,553,11,13,1,1,0,0,2,0,0,1,2,5,24,0.51,0.8,0.83,0.56,0.86,BRONX,0,381,2
+6,06M552,Gregorio Luperon High School for Science and Mathematics,10032,0,10,9,12,3,524,2,1,1,0,0,0,1,0,0,1,2,6,13,0.69,0.92,0.9,0.49,0.95,MANHATTAN,2,480,3
+14,14K477,East Williamsburg Scholars Academy,11211,1,5,9,12,3,335,7,6,1,0,0,0,2,0,0,1,2,4,31,0.64,0.77,0.75,0.3,0.82,BROOKLYN,1,410,2
+14,14K478,"The High School for Enterprise, Business and Technology",11211,1,5,9,12,3,872,7,6,1,0,0,0,2,0,0,1,2,8,22,0.78,0.85,0.74,0.61,0.72,BROOKLYN,1,461,2
+12,12X511,Bronx Envision Academy,10460,1,5,9,12,3,429,3,3,1,0,0,0,2,0,0,1,2,7,20,0.64,0.81,0.69,0.5,0.82,BRONX,0,380,2
+2,02M534,Harvest Collegiate High School,10011,0,30,9,12,3,487,5,3,1,1,0,0,2,0,0,1,2,3,36,0.87,0.85,0.85,0.79,0.83,MANHATTAN,2,422,3
+8,08X452,Gotham Collaborative High School,10473,1,6,9,12,3,553,5,7,1,0,0,0,2,0,0,1,1,3,27,0.67,0.8,0.6,0.36,0.82,BRONX,0,420,2
+17,17K122,Pathways in Technology Early College High School (P-TECH),11213,1,8,9,14,5,592,8,4,1,0,1,0,2,0,0,1,1,5,1,0.81,0.93,0.77,0.68,0.83,BROOKLYN,1,495,3
+7,07X223,The Laboratory School of Finance and Technology,10454,1,12,6,12,6,684,4,6,1,1,0,0,2,0,0,1,1,5,11,0.92,0.9,0.79,0.56,0.91,BRONX,0,450,5
+10,10X438,Fordham Leadership Academy,10458,1,15,9,12,3,342,4,6,1,0,0,0,1,0,0,1,3,4,1,0.72,0.9,0.61,0.32,0.7,BRONX,0,429,2
+11,11X509,High School of Language and Innovation,10469,1,6,9,12,3,363,10,11,1,0,0,0,2,0,0,1,2,3,13,0.73,0.87,0.84,0.51,0.82,BRONX,0,380,2
+4,04M680,"Heritage School, The",10029,0,17,9,12,3,294,8,7,1,0,0,0,2,0,0,1,1,2,11,0.73,0.88,0.8,0.41,0.8,MANHATTAN,2,395,2
+24,24Q530,International High School at LaGuardia Community College,11101,1,9,9,12,3,527,5,6,1,1,0,0,1,0,0,1,10,5,21,0.83,0.92,0.98,0.8,0.98,QUEENS,3,420,3
+2,02M139,Stephen T. Mather Building Arts & Craftsmanship High School,10019,1,24,9,12,3,394,7,5,1,0,0,0,1,0,0,1,1,2,21,0.83,0.87,0.84,0.56,0.86,MANHATTAN,2,395,3
+8,08X530,Longwood Preparatory Academy,10459,1,8,9,12,3,199,3,2,1,0,0,0,2,0,0,1,1,2,23,0.5,0.8,0.72,0.29,0.88,BRONX,0,455,2
+26,26Q435,Martin Van Buren High School,11427,1,8,9,12,3,1174,6,8,1,0,0,0,1,0,0,1,3,10,37,0.67,0.87,0.76,0.43,0.69,QUEENS,3,460,2
+2,02M260,The Clinton School,10003,1,42,6,12,6,604,1,2,1,0,0,0,1,0,0,1,1,5,20,0.78,0.97,0.84,0.56,0.96,MANHATTAN,2,407,4
+29,29Q265,Excelsior Preparatory High School,11413,1,3,9,12,3,483,7,7,2,0,0,0,2,0,0,1,1,5,14,0.79,0.87,0.72,0.52,0.8,QUEENS,3,417,3
+9,09X525,Bronx Leadership Academy High School,10457,0,12,9,12,3,583,2,3,1,0,0,0,1,0,0,1,1,4,12,0.54,0.82,0.56,0.44,0.66,BRONX,0,398,2
+10,10X434,Belmont Preparatory High School,10458,1,15,9,12,3,402,4,6,1,0,0,0,1,0,0,1,1,4,28,0.92,0.89,0.82,0.63,0.91,BRONX,0,457,3
+3,03M299,The Maxine Greene High School for Imaginative Inquiry,10023,1,16,9,12,3,378,10,10,1,0,0,0,2,0,0,1,2,5,12,0.67,0.83,0.68,0.4,0.83,MANHATTAN,2,376,2
+11,11X253,Bronx High School for Writing and Communication Arts,10467,1,8,9,12,3,338,8,7,1,0,0,0,1,0,0,1,1,4,8,0.67,0.81,0.84,0.46,0.84,BRONX,0,380,2
+1,01M292,Orchard Collegiate Academy,10002,1,11,9,12,3,171,1,1,1,0,0,0,2,0,0,1,1,2,14,0.66,0.87,0.78,0.36,0.93,MANHATTAN,2,455,2
+7,07X259,"H.E.R.O. High (Health, Education, and Research Occupations High School)",10455,1,5,9,14,5,496,3,2,1,0,1,0,2,0,0,1,2,5,9,0.72,0.83,0.76,0.56,0.81,BRONX,0,393,2
+2,02M529,Jacqueline Kennedy Onassis High School,10036,0,68,9,12,3,567,2,1,1,0,0,0,2,0,0,1,1,5,14,0.64,0.79,0.41,0.46,0.8,MANHATTAN,2,381,2
+15,15K462,John Jay School for Law,11215,1,4,9,12,3,439,4,8,1,0,0,0,1,0,0,1,2,5,10,0.86,0.85,0.84,0.55,0.83,BROOKLYN,1,380,3
+17,17K543,"Science, Technology and Research Early College High School at Erasmus (STAR)",11226,1,12,6,12,6,541,10,9,3,0,0,0,2,0,0,1,2,4,12,0.98,0.96,0.86,0.83,0.88,BROOKLYN,1,380,8
+2,02M544,Independence High School,10019,1,19,0,0,0,334,1,1,1,0,0,0,1,0,0,1,1,2,2,0.78,0.62,0.83,0.56,0.96,MANHATTAN,2,396.5,1
+3,03M403,The Global Learning Collaborative,10024,1,8,9,12,3,436,5,6,1,0,0,0,1,0,0,1,3,8,16,0.76,0.86,0.71,0.6,0.88,MANHATTAN,2,382,3
+12,12X248,"Metropolitan High School, The",10459,0,11,9,12,3,411,3,3,1,0,0,0,1,0,0,1,1,2,2,0.5,0.76,0.6,0.43,0.68,BRONX,0,381,2
+25,25Q240,Veritas Academy,11354,1,21,9,12,3,558,11,9,1,0,0,0,2,0,0,1,1,2,18,0.82,0.89,0.65,0.56,0.8,QUEENS,3,397,3
+21,21K348,High School of Sports Management,11214,1,8,9,12,3,242,13,8,1,0,0,0,2,0,0,1,1,5,14,0.67,0.81,0.7,0.48,0.68,BROOKLYN,1,450,2
+31,31R028,The Eagle Academy for Young Men of Staten Island,10304,1,7,6,11,5,253,14,16,2,0,0,0,2,0,1,0,1,5,8,0.78,0.87,0.75,0.56,0.77,STATEN ISLAND,4,370,2
+8,08X312,Millennium Art Academy,10473,1,6,9,12,3,432,5,7,1,0,0,0,2,0,0,1,1,6,28,0.72,0.85,0.82,0.44,0.83,BRONX,0,380,2
+29,29Q272,George Washington Carver High School for the Sciences,11413,1,3,9,12,3,468,7,7,2,0,0,0,2,0,0,1,1,7,1,0.78,0.88,0.69,0.66,0.82,QUEENS,3,380,3
+5,05M692,"High School for Mathematics, Science and Engineering at City College (HSMSE)",10031,0,11,9,12,3,500,7,3,1,0,0,0,2,0,0,1,2,9,31,0.99,0.96,0.83,0.99,0.97,MANHATTAN,2,455,10

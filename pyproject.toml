@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nyc-school-quality-explorer"
+version = "0.1.0"
+description = "Refactored CSE 6242 NYC High School quality prediction pipeline: vectorized preprocessing, leak-free scikit-learn CV benchmarks, and borough analytics."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+]
+
+[project.scripts]
+nyc-school-quality = "nyc_school_quality.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nyc_school_quality"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
