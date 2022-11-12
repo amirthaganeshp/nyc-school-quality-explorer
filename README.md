@@ -2,6 +2,8 @@
 
 Refactored and productionized from Georgia Tech **CSE 6242 (Data and Visual Analytics)** coursework (`School_quality_rating.ipynb` / `ClassifySchoolQuality.py`).
 
+**Live Interactive Dashboard:** https://amirthaganeshp.github.io/nyc-school-quality-explorer/
+
 ## Key Improvements Over Original Coursework
 - **Vectorized Preprocessing (`features.py`):** Replaced row-by-row `.loc` loops with vectorized regex/string transformations for phone normalization, district extraction (`dbn`), course counts, and school duration minutes.
 - **Zero-Leakage ML Pipeline (`modeling.py`):** Moved `SimpleImputer`, `StandardScaler`, and `SelectKBest` inside a `scikit-learn` `Pipeline` evaluated with K-Fold cross-validation instead of transforming the full dataset before splitting.

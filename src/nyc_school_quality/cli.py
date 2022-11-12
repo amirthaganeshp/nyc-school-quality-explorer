@@ -10,7 +10,11 @@ from pathlib import Path
 
 import pandas as pd
 
-from nyc_school_quality.explorer import summarize_by_borough, summarize_housing_forecasts
+from nyc_school_quality.explorer import (
+    build_dashboard_payload,
+    summarize_by_borough,
+    summarize_housing_forecasts,
+)
 from nyc_school_quality.modeling import benchmark_models
 
 
@@ -25,6 +29,12 @@ def build_parser() -> argparse.ArgumentParser:
     sum_p = sub.add_parser("borough-summary", help="Summarize school quality and price forecasts")
     sum_p.add_argument("--schools", type=Path, required=True, help="Path to school_data.csv")
     sum_p.add_argument("--prices", type=Path, default=None, help="Optional path to pricedata.csv")
+
+    web_p = sub.add_parser("export-web", help="Generate JSON data for the GitHub Pages site")
+    web_p.add_argument("--schools", type=Path, required=True, help="Path to school_data.csv")
+    web_p.add_argument("--prices", type=Path, required=True, help="Path to pricedata.csv")
+    web_p.add_argument("--out", type=Path, required=True, help="Output dashboard.json path")
+    web_p.add_argument("--splits", type=int, default=5, help="Number of CV folds")
     return parser
 
 
@@ -47,6 +57,14 @@ def main(argv: Sequence[str] | None = None) -> int:
                 prices_df, top_n=5
             ).to_dict(orient="records")
         print(json.dumps(payload, indent=2))
+        return 0
+
+    if args.command == "export-web":
+        schools_df = pd.read_csv(args.schools)
+        prices_df = pd.read_csv(args.prices)
+        payload = build_dashboard_payload(schools_df, prices_df, n_splits=args.splits)
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        args.out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
         return 0
 
     return 2

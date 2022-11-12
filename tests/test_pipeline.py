@@ -78,3 +78,10 @@ def test_borough_and_housing_summaries_and_cli(capsys: pytest.CaptureFixture[str
     assert rc == 0
     eval_out = json.loads(capsys.readouterr().out)
     assert len(eval_out) == 3
+
+    out_json = REPO_ROOT / "docs" / "data" / "dashboard.json"
+    if out_json.exists():
+        data = json.loads(out_json.read_text(encoding="utf-8"))
+        assert data["meta"]["total_schools"] == 447
+        assert len(data["benchmarks"]) == 3
+        assert len(data["boroughs"]) == 5

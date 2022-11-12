@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NYC School Quality Explorer | CSE 6242 Showcase</title>
+  <meta name="description" content="Interactive explorer for NYC High School GreatSchools rating predictions, 5-fold CV benchmarks, borough analytics, and 5-year housing forecasts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <div class="brand-group">
+        <a class="back-link" href="https://amirthaganeshp.github.io/">← Portfolio</a>
+        <span class="sep">/</span>
+        <span class="brand-title">NYC School Quality Explorer</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn-outline" href="https://github.com/amirthaganeshp/nyc-school-quality-explorer" target="_blank" rel="noopener">GitHub Repo →</a>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Georgia Tech CSE 6242 Refactored · Zero-Leakage Scikit-Learn Pipeline</p>
+      <h1>NYC High School Quality &amp; Housing Explorer</h1>
+      <p class="lead">
+        Interactive results from a refactored, leak-free 5-fold cross-validation pipeline predicting GreatSchools ratings (1–10) across <strong>447 NYC high schools</strong> alongside borough graduation rates and 5-year home price forecasts.
+      </p>
+      <div id="kpiGrid" class="kpi-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">
+        <h2>5-Fold Cross-Validation Model Benchmark</h2>
+        <p>Imputation, scaling, and mutual-information feature selection executed strictly inside each CV fold.</p>
+      </div>
+      <div id="benchmarkGrid" class="bench-grid"></div>
+    </section>
+
+    <section class="section two-col">
+      <div class="panel">
+        <div class="sec-head">
+          <h2>Quality &amp; Graduation by Borough</h2>
+          <p>Click any borough row to filter the school directory below.</p>
+        </div>
+        <div id="boroughBars" class="bars-list"></div>
+      </div>
+
+      <div class="panel">
+        <div class="sec-head">
+          <h2>Top 5-Year Housing Growth Regions</h2>
+          <p>Projected appreciation from NYC neighborhood price forecast data.</p>
+        </div>
+        <div id="housingBars" class="bars-list"></div>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="sec-head row-between">
+        <div>
+          <h2>NYC High School Directory</h2>
+          <p id="schoolCountLabel">Loading schools...</p>
+        </div>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="Search school, DBN, or ZIP..." aria-label="Search schools">
+          <select id="boroughSelect" aria-label="Filter by borough">
+            <option value="ALL">All Boroughs</option>
+          </select>
+          <label class="range-label">
+            Min Rate: <strong id="minRateVal">1</strong>
+            <input id="minRateInput" type="range" min="1" max="10" step="1" value="1">
+          </label>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="school_name">School</th>
+              <th data-sort="dbn">DBN</th>
+              <th data-sort="Borough">Borough</th>
+              <th data-sort="Rate" class="num">Rate ↓</th>
+              <th data-sort="grad_rate" class="num">Grad Rate</th>
+              <th data-sort="attendance_rate" class="num">Attendance</th>
+              <th data-sort="#_AP_cours" class="num">AP Courses</th>
+              <th data-sort="total_students" class="num">Students</th>
+            </tr>
+          </thead>
+          <tbody id="schoolsBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Built from <a href="https://github.com/amirthaganeshp/nyc-school-quality-explorer" target="_blank" rel="noopener">nyc-school-quality-explorer</a> · Amirtha Ganesh Pugazhendhi</span>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
