@@ -33,6 +33,12 @@ def build_parser() -> argparse.ArgumentParser:
     web_p = sub.add_parser("export-web", help="Generate JSON data for the GitHub Pages site")
     web_p.add_argument("--schools", type=Path, required=True, help="Path to school_data.csv")
     web_p.add_argument("--prices", type=Path, required=True, help="Path to pricedata.csv")
+    web_p.add_argument(
+        "--raw-schools",
+        type=Path,
+        default=None,
+        help="Optional path to 2020highschool.csv for Latitude/Longitude coordinates",
+    )
     web_p.add_argument("--out", type=Path, required=True, help="Output dashboard.json path")
     web_p.add_argument("--splits", type=int, default=5, help="Number of CV folds")
     return parser
@@ -62,7 +68,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.command == "export-web":
         schools_df = pd.read_csv(args.schools)
         prices_df = pd.read_csv(args.prices)
-        payload = build_dashboard_payload(schools_df, prices_df, n_splits=args.splits)
+        raw_df = pd.read_csv(args.raw_schools) if args.raw_schools is not None else None
+        payload = build_dashboard_payload(
+            schools_df, prices_df, raw_schools_df=raw_df, n_splits=args.splits
+        )
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
         return 0

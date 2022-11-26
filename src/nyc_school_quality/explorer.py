@@ -54,6 +54,7 @@ def build_dashboard_payload(
     schools_df: pd.DataFrame,
     prices_df: pd.DataFrame,
     *,
+    raw_schools_df: pd.DataFrame | None = None,
     n_splits: int = 5,
 ) -> dict[str, object]:
     """Build JSON-serializable payload for the static GitHub Pages dashboard."""
@@ -61,11 +62,21 @@ def build_dashboard_payload(
     boroughs = summarize_by_borough(schools_df).to_dict(orient="records")
     housing = summarize_housing_forecasts(prices_df, top_n=12).to_dict(orient="records")
 
+    enriched = schools_df.copy()
+    if raw_schools_df is not None and {"dbn", "Latitude", "Longitude"}.issubset(
+        raw_schools_df.columns
+    ):
+        geo = raw_schools_df[["dbn", "Latitude", "Longitude"]].drop_duplicates(subset=["dbn"])
+        enriched = enriched.merge(geo, on="dbn", how="left")
+
     school_cols = [
+        "school_dist_code",
         "dbn",
         "school_name",
         "Borough",
         "zipcode",
+        "Latitude",
+        "Longitude",
         "Rate",
         "grad_rate",
         "attendance_rate",
@@ -74,12 +85,15 @@ def build_dashboard_payload(
         "#_AP_cours",
         "#_Lan_cours",
     ]
-    available = [c for c in school_cols if c in schools_df.columns]
-    clean_schools = schools_df[available].copy()
+    available = [c for c in school_cols if c in enriched.columns]
+    clean_schools = enriched[available].copy()
     for num_col in ("Rate", "grad_rate", "attendance_rate", "satisfaction_rate"):
         if num_col in clean_schools.columns:
             clean_schools[num_col] = pd.to_numeric(clean_schools[num_col], errors="coerce").round(3)
-    for int_col in ("total_students", "#_AP_cours", "#_Lan_cours", "zipcode"):
+    for geo_col in ("Latitude", "Longitude"):
+        if geo_col in clean_schools.columns:
+            clean_schools[geo_col] = pd.to_numeric(clean_schools[geo_col], errors="coerce").round(6)
+    for int_col in ("school_dist_code", "total_students", "#_AP_cours", "#_Lan_cours", "zipcode"):
         if int_col in clean_schools.columns:
             clean_schools[int_col] = (
                 pd.to_numeric(clean_schools[int_col], errors="coerce").fillna(0).astype(int)
@@ -87,6 +101,43 @@ def build_dashboard_payload(
     clean_schools = clean_schools.sort_values(
         by=["Rate", "grad_rate", "school_name"], ascending=[False, False, True]
     )
+
+    district_stats: dict[str, dict[str, object]] = {}
+    if "school_dist_code" in clean_schools.columns:
+        dist_grp = clean_schools.groupby("school_dist_code", as_index=False).agg(
+            school_count=("dbn", "count"),
+            mean_rate=("Rate", "mean"),
+            mean_grad_rate=("grad_rate", "mean"),
+        )
+        for row in dist_grp.to_dict(orient="records"):
+            district_stats[str(int(row["school_dist_code"]))] = {
+                "school_count": int(row["school_count"]),
+                "mean_rate": round(float(row["mean_rate"]), 2),
+                "mean_grad_rate": round(float(row["mean_grad_rate"]), 3),
+            }
+
+    prices_clean = prices_df.copy()
+    prices_clean.columns = [str(c).strip() for c in prices_clean.columns]
+    neighborhood_prices: dict[str, dict[str, float]] = {}
+    col_map = {
+        "y0": "Current Home Price",
+        "y1": "1 Year Forecast",
+        "y2": "2 Year Forecast",
+        "y3": "3 Year Forecast",
+        "y4": "4 Year Forecast",
+        "y5": "5 Year Forecast",
+    }
+    for _, prow in prices_clean.iterrows():
+        region = str(prow.get("Region", "")).strip()
+        if not region:
+            continue
+        entry: dict[str, float] = {}
+        for key, col_name in col_map.items():
+            val = pd.to_numeric(prow.get(col_name), errors="coerce")
+            if pd.notna(val):
+                entry[key] = round(float(val), 0)
+        if entry:
+            neighborhood_prices[region] = entry
 
     return {
         "meta": {
@@ -97,5 +148,7 @@ def build_dashboard_payload(
         "benchmarks": benchmarks,
         "boroughs": boroughs,
         "housing_forecasts": housing,
+        "district_stats": district_stats,
+        "neighborhood_prices": neighborhood_prices,
         "schools": clean_schools.to_dict(orient="records"),
     }

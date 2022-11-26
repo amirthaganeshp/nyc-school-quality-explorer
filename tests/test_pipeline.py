@@ -85,3 +85,5 @@ def test_borough_and_housing_summaries_and_cli(capsys: pytest.CaptureFixture[str
         assert data["meta"]["total_schools"] == 447
         assert len(data["benchmarks"]) == 3
         assert len(data["boroughs"]) == 5
+        assert len(data["district_stats"]) == 32
+        assert all("Latitude" in s and "Longitude" in s for s in data["schools"])

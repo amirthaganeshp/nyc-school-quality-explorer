@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NYC School Quality Explorer | CSE 6242 Showcase</title>
-  <meta name="description" content="Interactive explorer for NYC High School GreatSchools rating predictions, 5-fold CV benchmarks, borough analytics, and 5-year housing forecasts.">
+  <meta name="description" content="Interactive NYC map & ML explorer for High School GreatSchools ratings, 5-fold CV benchmarks, school districts, and 5-year housing forecasts.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="style.css">
   <script>
     try {
@@ -36,9 +37,68 @@
       <p class="eyebrow">Georgia Tech CSE 6242 Refactored · Zero-Leakage Scikit-Learn Pipeline</p>
       <h1>NYC High School Quality &amp; Housing Explorer</h1>
       <p class="lead">
-        Interactive results from a refactored, leak-free 5-fold cross-validation pipeline predicting GreatSchools ratings (1–10) across <strong>447 NYC high schools</strong> alongside borough graduation rates and 5-year home price forecasts.
+        Interactive NYC neighborhood &amp; school-district map paired with a refactored 5-fold CV pipeline predicting GreatSchools ratings (1–10) across <strong>447 NYC high schools</strong> and 5-year home price forecasts.
       </p>
       <div id="kpiGrid" class="kpi-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section panel">
+      <div class="sec-head row-between">
+        <div>
+          <h2>Interactive NYC Neighborhood &amp; School Map</h2>
+          <p>Tune school-quality importance, home-price budget, and forecast horizon to score 494 NYC neighborhood zones and inspect all 447 high schools.</p>
+        </div>
+        <label class="check-label">
+          <input id="toggleSchools" type="checkbox" checked>
+          Show School Markers
+        </label>
+      </div>
+
+      <div class="map-controls">
+        <div class="ctrl-box">
+          <div class="ctrl-top">
+            <span>School Importance Weight</span>
+            <strong id="weightVal">60%</strong>
+          </div>
+          <input id="weightInput" type="range" min="0" max="100" step="5" value="60">
+        </div>
+
+        <div class="ctrl-box">
+          <div class="ctrl-top">
+            <span>Max Home Price Budget</span>
+            <strong id="priceLimitVal">$2,500,000+</strong>
+          </div>
+          <input id="priceLimitInput" type="range" min="300000" max="2500000" step="50000" value="2500000">
+        </div>
+
+        <div class="ctrl-box">
+          <div class="ctrl-top">
+            <span>Housing Price Horizon</span>
+          </div>
+          <select id="horizonSelect" aria-label="Forecast horizon">
+            <option value="y0">Current Home Price</option>
+            <option value="y1">1-Year Forecast</option>
+            <option value="y3">3-Year Forecast</option>
+            <option value="y5">5-Year Forecast</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="map-shell">
+        <div id="nycMap" aria-label="Interactive New York City map"></div>
+        <aside id="mapInspector" class="map-inspector">
+          <h3>Hover a Neighborhood</h3>
+          <p class="muted">Move over any NYC neighborhood polygon to inspect its school district rating, graduation rate, and housing forecast—or click any school circle.</p>
+        </aside>
+      </div>
+
+      <div class="legend-row">
+        <span><i class="dot high"></i> School Rate 8–10</span>
+        <span><i class="dot mid"></i> School Rate 5–7</span>
+        <span><i class="dot low"></i> School Rate 1–4</span>
+        <span><i class="swatch hood-high"></i> High Neighborhood Score</span>
+        <span><i class="swatch hood-low"></i> Lower / Over Budget</span>
+      </div>
     </section>
 
     <section class="section">
@@ -53,7 +113,7 @@
       <div class="panel">
         <div class="sec-head">
           <h2>Quality &amp; Graduation by Borough</h2>
-          <p>Click any borough row to filter the school directory below.</p>
+          <p>Click any borough row to filter both the map markers and school directory below.</p>
         </div>
         <div id="boroughBars" class="bars-list"></div>
       </div>
@@ -109,6 +169,7 @@
     <span>Built from <a href="https://github.com/amirthaganeshp/nyc-school-quality-explorer" target="_blank" rel="noopener">nyc-school-quality-explorer</a> · Amirtha Ganesh Pugazhendhi</span>
   </footer>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="app.js" defer></script>
 </body>
 </html>
