@@ -293,7 +293,11 @@
   }
 
   function initMap() {
-    if (typeof L === 'undefined') return;
+    if (typeof L === 'undefined') {
+      var mapBox = document.getElementById('nycMap');
+      mapBox.textContent = 'Map library failed to load. Please refresh the page.';
+      return;
+    }
     map = L.map('nycMap', { scrollWheelZoom: true }).setView([40.7128, -73.96], 11);
     updateTileLayer();
     renderNeighborhoodLayer();
@@ -301,8 +305,8 @@
   }
 
   Promise.all([
-    fetch('data/dashboard.json').then(function (r) { return r.json(); }),
-    fetch('data/borders.json').then(function (r) { return r.json(); })
+    fetch('data/dashboard.json?v=3').then(function (r) { return r.json(); }),
+    fetch('data/borders.json?v=3').then(function (r) { return r.json(); })
   ]).then(function (results) {
     state.data = results[0];
     state.borders = results[1];

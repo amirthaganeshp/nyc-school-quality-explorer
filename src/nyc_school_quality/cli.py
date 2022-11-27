@@ -73,7 +73,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             schools_df, prices_df, raw_schools_df=raw_df, n_splits=args.splits
         )
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        args.out.write_text(json.dumps(payload, indent=2, allow_nan=False) + "\n", encoding="utf-8")
         return 0
 
     return 2
